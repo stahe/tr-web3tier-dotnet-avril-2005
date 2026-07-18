@@ -1,0 +1,2138 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/tr-web3tier-dotnet-avril-2005/ekler.html">
+      
+      
+        <link rel="prev" href="bolum-2.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>3. Ekler - Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-ekler" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma" class="md-header__button md-logo" aria-label="Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. Ekler
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Karanlık moda geç"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık moda geç" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Aydınlık moda geç"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aydınlık moda geç" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/tr-web3tier-dotnet-avril-2005" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma" class="md-nav__button md-logo" aria-label="Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Spring.NET ve VB.NET ile üç katmanlı bir web uygulaması oluşturma
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/tr-web3tier-dotnet-avril-2005" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hoş geldiniz
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bolum-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Bölüm 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bolum-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Bölüm 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Ekler
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="ekler.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Ekler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-da-visual-studionet-ile-bir-web-projesi-olusturma-aile-xp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. &#x27;da Visual Studio.net ile bir web projesi oluşturma Aile XP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-cassini-web-sunucusunu-nereden-bulabiliriz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Cassini web sunucusunu nereden bulabiliriz?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-springi-nerede-bulabilirim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Spring&#x27;i nerede bulabilirim?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-nuniti-nereden-bulabilirim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Nunit&#x27;i nereden bulabilirim?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-firebird-sinde-sgbd-nerede-bulunur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5. Firebird&#x27; &#x27;sinde SGBD nerede bulunur?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-ib-experti-nereden-bulabilirim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6. IB- Expert&#x27;i nereden bulabilirim?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37-surucusunu-yukleme-ve-kullanma-odbc-icin-firebird" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7. sürücüsünü yükleme ve kullanma ODBC için [Firebird]
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#38-surucuyu-yukleme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8. Sürücüyü yükleme
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#39-odbc-kaynag-olusturma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9. ODBC kaynağı oluşturma
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#310-odbc-kaynagn-test-edin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10. ODBC kaynağını test edin
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#311-odbc-firebird-kaynagnn-baglant-dizesi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11. ODBC Firebird kaynağının bağlantı dizesi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#312-sgbd-msdei-nereden-bulabilirim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12. SGBD MSDE&#x27;i nereden bulabilirim?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#313-msde-manager-nerede-bulunur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13. MSDE Manager nerede bulunur?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#314-ems-ms-ve-sql-manager-nereden-bulabiliriz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14. EMS , MS ve SQL Manager&#x27;ı nereden bulabiliriz?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#315-odbc-msde-kaynag-olusturma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15. ODBC [MSDE] kaynağı oluşturma
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#316-msde-veritabanna-baglant-dizesi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.16. MSDE veritabanına bağlantı dizesi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="3-ekler">3. <span style="color: #365f91">Ekler</span></h1>
+<p><span id="xp" name="xp" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc607501485261408" name="refheadingtoc607501485261408" class="odt-bookmark-anchor"></span></p>
+<h2 id="31-da-visual-studionet-ile-bir-web-projesi-olusturma-aile-xp">3.1. <span style="color: #4f81bd">&#x27;da Visual Studio.net ile bir web projesi oluşturma Aile XP</span></h2>
+<p>Visual Studio.net ile farklı türde projeler oluşturulabilir:</p>
+<p><img src="images/10000000000000F900000095DAB762AC.png" width="174" height="104" style="width:4.611cm;height:2.759cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000F900000095DAB762AC.png" /></p>
+<p>Bir web uygulaması projesi oluşturmak için genellikle [Application Web ASP.NET] türü seçilir. Bu tür bir proje, yerel veya uzak bir IIS web sunucusunun varlığını gerektirir. Windows XP işletim sistemli bir bilgisayarda çalışılıyorsa, bu sunucu mevcut değildir ve kurulması da mümkün değildir. Dolayısıyla [Application Web ASP.NET] türünde bir proje oluşturulamaz.</p>
+<p>Birkaç küçük dezavantajı göze alarak bu engeli aşabilirsiniz. Bunun için:</p>
+<ul>
+  <li>IIS sunucusu yerine Cassini web sunucusunu kullanmak. Bu sunucu, Microsoft&#x27;un web sitesinden ücretsiz olarak indirilebilir.
+  </li>
+  <li>[Application Web ASP.NET] projesi yerine [Bibliothèque de classes] projesini kullanmak
+  </li>
+</ul>
+
+<p>Nasıl yapılacağını gösteren basit bir proje oluşturalım.</p>
+<ul>
+  <li>[Bibliothèque de classes] projesini oluşturun
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000A0000000813CE641B7.png" width="112" height="90" style="display:inline-block; margin:4px;width:2.96cm;height:2.388cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A0000000813CE641B7.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000013100000096C4301070.png" width="214" height="105" style="display:inline-block; margin:4px;width:5.65cm;height:2.778cm;" class="odt-zoomable" data-zoom-src="images/100000000000013100000096C4301070.png" /></td></tr></table>
+
+<ul>
+  <li>[Class1.vb]&#x27;i silin
+  </li>
+</ul>
+
+<p><img src="images/100000000000009F0000005F54B0F3AF.png" width="111" height="66" style="width:2.939cm;height:1.759cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000009F0000005F54B0F3AF.png" /></p>
+<ul>
+  <li>Projeye [Fichier texte] türünde yeni bir öğe ekleyin ve adına [demo.aspx] adını verin:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001E30000009420EB2805.png" width="340" height="104" style="display:inline-block; margin:4px;width:8.998cm;height:2.755cm;" class="odt-zoomable" data-zoom-src="images/10000000000001E30000009420EB2805.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000A7000000D24994CA81.png" width="117" height="147" style="display:inline-block; margin:4px;width:3.089cm;height:3.888cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A7000000D24994CA81.png" /></td></tr></table>
+
+<ul>
+  <li>[demo.aspx] dosyası bir web sayfası olarak tanınır ve ona bir sayfa düzenleyicisi atanır. Bu düzenleyicide iki panel bulunur:
+  </li>
+  <li>Sayfayı grafiksel olarak oluşturmak için [design]
+  </li>
+  <li>[HTML]: Sayfanın koduna erişmek için HTML
+  </li>
+</ul>
+
+<p><img src="images/1000000000000295000001199208A46B.png" width="463" height="196" style="width:12.24cm;height:5.198cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000295000001199208A46B.png" /></p>
+<ul>
+  <li>[Affichage/Code]&#x27;i seçerek sayfanın VB kod kısmını görüntülemek istersek hiçbir şey olmaz. Sayfanın VB koduna erişim sağlanamaz.
+  </li>
+</ul>
+
+<ul>
+  <li>[HTML] paneline gidin ve [demo.aspx] sayfasını [demo.aspx.vb] koduna bağlayacak kodu girin:
+  </li>
+</ul>
+
+<p><img src="images/10000000000003070000004D642C56D1.png" width="680" height="68" style="width:17.995cm;height:1.787cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003070000004D642C56D1.png" /></p>
+<ul>
+  <li>[Affichage code - F7] aracılığıyla sayfaya ait kontrol kodunu görüntüleyin. [demo.aspx.vb] dosyası elde edilir:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000262000000E27ABF392F.png" width="427" height="158" style="width:11.298cm;height:4.187cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000262000000E27ABF392F.png" /></p>
+<ul>
+  <li>[demo.aspx] sayfası artık [.aspx] web sayfası olarak tanınır ve ona [.aspx.vb] kontrol kodu atanır.
+  </li>
+</ul>
+
+<ul>
+  <li>[demo.aspx]&#x27;in [Design] paneline geri dönelim ve şu sayfayı çizelim:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000C700000042DA491691.png" width="159" height="53" style="width:4.209cm;height:1.401cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C700000042DA491691.png" /></p>
+<p>Sayfa, metin ve [Label] türünde, kimliği [lblHeure] olan bir sunucu bileşeni içeriyor.</p>
+<ul>
+  <li>[HTML] paneline geçelim. Burada şu kodu buluyoruz:
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>&lt;%@ Page codebehind=&quot;demo.aspx.vb&quot; inherits=&quot;demo.demo&quot; autoeventwireup=&quot;false&quot; Language=&quot;vb&quot; %&gt;
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Démo ASPX, il est
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>&lt;asp:Label id=&quot;lblHeure&quot; runat=&quot;server&quot;&gt;&lt;/asp:Label&gt;
+</code></pre></div>
+<p>Bu kod, HTML sözdizimi açısından eksiktir. Hadi tamamlayalım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="err">&lt;</span>%@ Page codebehind=&quot;demo.aspx.vb&quot; inherits=&quot;demo.demo&quot; autoeventwireup=&quot;false&quot; Language=&quot;vb&quot; %&gt;
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>démo ASPX<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>        Démo ASPX, il est
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>        <span class="p">&lt;</span><span class="nt">asp:Label</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;lblHeure&quot;</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;&lt;/</span><span class="nt">asp:Label</span><span class="p">&gt;</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<ul>
+  <li>[demo.aspx.vb] koduna geçelim ve [lblHeure] bileşenine saati ekleyecek kontrol kodunu yazalım. Bu kodun, kod yazma yardımcısı olan Intellisense tarafından tanınmadığını görüyoruz.
+  </li>
+  <li>[demo.aspx] ve [demo.aspx.vb] dosyalarını önce kaydedip kapatın, ardından yeniden açın. [demo.aspx.vb] koduna geçin. Bu sefer, [demo.aspx] bileşenindeki [lblHeure] bileşeni, [demo.aspx.vb] kodunda Intellisense tarafından doğru şekilde tanınmaktadır. Kodu tamamlayın:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001B7000000CDDA9F7693.png" width="351" height="164" style="width:9.289cm;height:4.337cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B7000000CDDA9F7693.png" /></p>
+<ul>
+  <li>[Générer/Générer demo] ile projeyi oluşturun. Oluşturma işlemi sorunsuz gerçekleşirse, projenin [bin] klasöründe DLL dosyası oluşturulur:
+  </li>
+</ul>
+
+<p><img src="images/100000000000011B0000004DFC93CCC4.png" width="283" height="77" style="width:7.484cm;height:2.036cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011B0000004DFC93CCC4.png" /></p>
+<ul>
+  <li>Testlere hazırız. Cassini sunucusunu (bkz. sonraki paragraf) şu şekilde yapılandırıyoruz:
+  </li>
+</ul>
+
+<p><img src="images/100000000000018F000000C90BEB60D4.png" width="279" height="141" style="width:7.391cm;height:3.718cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018F000000C90BEB60D4.png" /></p>
+<p>Cassini kısayolunun hedefi şu şekilde tanımlanır: </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>&quot;E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812\WebServer.exe&quot; /path:&quot;D:\temp\07-04-05\demo&quot; /vpath:&quot;/demo&quot;
+</code></pre></div>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>E:\..\WebServer.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">yürütülebilir dosyanın yolu</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>D:\temp\07-04-05\demo
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Visual Studio web projesi klasörünün yolu</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>/demo
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ilişkili sanal yol</div></td></tr></table>
+
+<ul>
+  <li>Cassini&#x27;yi başlatın. Simgesi görev çubuğuna eklenir. Simgeye sağ tıklayın ve [Show details] seçeneğini seçerek web sunucusunun doğru şekilde yapılandırıldığını kontrol edin:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A8000000DEBE86C217.png" width="339" height="178" style="width:8.968cm;height:4.701cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A8000000DEBE86C217.png" /></p>
+<ul>
+  <li> Bir tarayıcıyla, URL [http://localhost/demo/demo.aspx] adresini girerek oluşturduğumuz sayfayı açalım. Aşağıdaki sonucu elde ederiz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001AD000000850A1F3875.png" width="343" height="107" style="width:9.081cm;height:2.819cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001AD000000850A1F3875.png" /></p>
+<p>Visual Studio&#x27;da aşağıdakileri kullanarak bir web uygulaması oluşturmayı başardık:</p>
+<ul>
+  <li>[bibliothèque de classes] türünde bir proje
+  </li>
+  <li>Cassini web sunucusu
+  </li>
+</ul>
+
+<p>Artık, Windows XP Aile Sürümü gibi, IIS sunucusuna sahip olmayan bilgisayarlarda web uygulamaları oluşturabiliyoruz.</p>
+<p><span id="cassini" name="cassini" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc109730452231679" name="refheadingtoc109730452231679" class="odt-bookmark-anchor"></span></p>
+<h2 id="32-cassini-web-sunucusunu-nereden-bulabiliriz">3.2. <span style="color: #4f81bd">Cassini web sunucusunu nereden bulabiliriz?</span></h2>
+<p>Microsoft’un .NET platformuyla çalışmak için Cassini web sunucusunu kullanabilirsiniz. Bu sunucu, [WebMatrix] adlı bir ürün aracılığıyla kullanılabilir; bu ürün, .NET platformlarında ücretsiz bir web geliştirme ortamıdır ve URL adresinden erişilebilir: </p>
+<p><img src="images/100000000000027700000130BF83E1F5.png" width="441" height="213" style="width:11.679cm;height:5.629cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000027700000130BF83E1F5.png" /></p>
+<p>Ürünün kurulum adımlarını dikkatle takip edeceğiz:</p>
+<ul>
+  <li>.NET platformunu indirip kurun (1.1, Mart 2004)
+  </li>
+  <li>WebMatrix dosyasını indirip kurun
+  </li>
+  <li>MSDE&#x27;i (Microsoft Data Engine) indirip kurun; bu, SQL Server&#x27;ın sınırlı bir sürümüdür.
+  </li>
+</ul>
+
+<p>Kurulum tamamlandığında, [WebMatrix] ürünü yüklü programlar listesinde görünür:</p>
+<p><img src="images/1000000000000196000000573DB796C0.png" width="325" height="70" style="width:8.588cm;height:1.84cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000196000000573DB796C0.png" /></p>
+<p>[ASP.NET] Web Matrix bağlantısı, IDE geliştirme sürümünü başlatır: ASP.NET:</p>
+<p><img src="images/100000000000022E00000197561B2721.png" width="390" height="285" style="width:10.328cm;height:7.541cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022E00000197561B2721.png" /></p>
+<p>[Class Browser] bağlantısı, .NET sınıflarını keşfetme aracını başlatır:</p>
+<p><img src="images/1000000000000207000000C4C12F91AA.png" width="363" height="137" style="width:9.61cm;height:3.628cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000207000000C4C12F91AA.png" /></p>
+<p>Kurulumu test etmek için [WebMatrix]&#x27;i çalıştıralım:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003A3000003448DD12D45.png" width="466" height="418" style="display:inline-block; margin:4px;width:12.317cm;height:11.06cm;" class="odt-zoomable" data-zoom-src="images/10000000000003A3000003448DD12D45.png" /></td></tr></table>
+
+<p>İlk başlatma sırasında, [WebMatrix] yeni projet.C&#x27;in özelliklerini sorar; bu, varsayılan yapılandırmasıdır. Başlangıçta bu iletişim kutusunun görünmemesi için yapılandırılabilir. Bunu [File/New File] seçeneği ile sağlayabiliriz. [WebMatrix], çeşitli web uygulamaları için şablonlar oluşturmaya olanak tanır. Yukarıda (1) ile bir web sayfası olan [ASP.ET Page] uygulamasını oluşturmak istediğimizi belirttik. (2) ile bu web sayfasının yerleştirileceği klasörü belirtiyoruz. (3) numaralı adımda sayfanın adını belirliyoruz. Sayfanın adı .aspx uzantısına sahip olmalıdır. Son olarak (4) numaralı adımda, VB.NET diliyle çalışmak istediğimizi belirtiyoruz; [WebMatrix] ayrıca C# ve J# dillerini de desteklemektedir. Bu işlem tamamlandıktan sonra, [WebMatrix], [demo1.aspx] dosyasının düzenleme sayfasını görüntüler. Buraya aşağıdaki kodu yerleştiririz:</p>
+<p><img src="images/100000000000012D00000079AF7637E9.png" width="241" height="97" style="width:6.368cm;height:2.558cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012D00000079AF7637E9.png" /></p>
+<ul>
+  <li>[Design] sekmesi, oluşturmak istediğimiz web sayfasını &quot;tasarlamamıza&quot; olanak tanır. Bu işlem, Windows uygulamaları oluşturmaya yarayan IDE ile aynı şekilde gerçekleşir.
+  </li>
+  <li>[Design]&#x27;teki web sayfasının grafik tasarımı, [HTML] sekmesinde HTML kodunu oluşturacaktır
+  </li>
+  <li>Web sayfası, örneğin bir düğme gibi, tepki verilmesi gereken olaylar üreten denetimler içerebilir. Bu olaylar, [Code] sekmesine yerleştirilecek olan VB.NET kodu tarafından yönetilecektir
+  </li>
+  <li>Sonuç olarak, demo1.aspx dosyası, HTML ve VB.NET kodlarını birleştiren bir metin dosyasıdır; bu dosya, [Design]&#x27;te yapılan grafik tasarımın, [HTML] dosyasına elle eklenebilen HTML kodundan ve [Code] dosyasına yerleştirilen VB.NET kodundan oluşur. Dosyanın tamamı [All] sekmesinde mevcuttur.
+  </li>
+  <li>Deneyimli bir ASP.ET geliştiricisi, herhangi bir IDE yardımı olmadan bir metin düzenleyicisiyle doğrudan demo1.aspx dosyasını oluşturabilir.
+  </li>
+</ul>
+
+<p>[All] seçeneğini seçelim. [WebMatrix]&#x27;in zaten kod ürettiğini görüyoruz:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="err">&lt;</span>%@ Page Language=&quot;VB&quot; %&gt;
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">     </span><span class="s1">&#39; Sayfa kodunu buraya ekleyin</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="s1">    &#39;</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a>    <span class="p">&lt;</span><span class="nt">form</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a>         <span class="cm">&lt;!-- İçeriği buraya ekleyin --&gt;</span>
+<a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a>    <span class="p">&lt;/</span><span class="nt">form</span><span class="p">&gt;</span>
+<a id="__codelineno-6-15" name="__codelineno-6-15" href="#__codelineno-6-15"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-6-16" name="__codelineno-6-16" href="#__codelineno-6-16"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Burada bu kodu açıklamaya çalışmayacağız. Kodu şu şekilde dönüştürüyoruz:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>    <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Démo asp.net <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>    Il est <span class="err">&lt;</span>% =Date.Now.ToString(&quot;hh:mm:ss&quot;) %&gt;
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Yukarıdaki kod, HTML ve VB.NET kodlarının bir karışımıdır. Bu kod, &lt;% ... %&gt; etiketleri arasına yerleştirilmiştir. Bu kodu çalıştırmak için [View/Start] seçeneğini kullanıyoruz. [WebMatrix], Cassini web sunucusu henüz başlatılmamışsa onu başlatır </p>
+<p><img src="images/10000000000001BE0000012C81C4137D.png" width="312" height="210" style="width:8.259cm;height:5.547cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BE0000012C81C4137D.png" /></p>
+<p>Bu iletişim kutusunda önerilen varsayılan değerleri kabul edip [Start] seçeneğini seçebiliriz. Böylece web sunucusu etkin hale gelir. [WebMatrix], bulunduğu makinenin varsayılan tarayıcısını başlatır ve URL http://localhost:8080/demo1.aspx adresini ister:</p>
+<p><img src="images/10000000000001D60000006273BDCF3F.png" width="376" height="78" style="width:9.948cm;height:2.071cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D60000006273BDCF3F.png" /></p>
+<p>Cassini sunucusunu [WebMatrix] dışında kullanmak mümkündür. Sunucunun yürütülebilir dosyası &lt;WebMatrix&gt;\&lt;sürüm&gt;\WebServer.exe konumunda bulunur; burada &lt;WebMatrix&gt;, [WebMatrix]&#x27;in kurulum dizinidir ve &lt;version&gt; ise sürüm numarasıdır:</p>
+<p><img src="images/10000000000001750000011B3CCCC791.png" width="261" height="198" style="width:6.907cm;height:5.241cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001750000011B3CCCC791.png" /></p>
+<p>Bir DOS penceresi açalım ve Cassini sunucusunun klasörüne gidelim:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;dir
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>...
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>29/05/2003  11:00               53 248 WebServer.exe
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>...
+</code></pre></div>
+<p>[WebServer.exe] dosyasını herhangi bir parametre olmadan çalıştıralım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver
+</code></pre></div>
+<p>Bir yardım penceresi açılıyor:</p>
+<p><img src="images/10000000000001E20000014D867BCBA8.png" width="386" height="266" style="width:10.201cm;height:7.049cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E20000014D867BCBA8.png" /></p>
+<p>Cassini web sunucusu olarak da bilinen [WebServer] uygulaması üç parametre kabul eder:</p>
+<ul>
+  <li><b>/port</b>: web hizmetinin bağlantı noktası numarası. Herhangi bir değer olabilir. Varsayılan değer 80&#x27;dir
+  </li>
+  <li><b>/path</b>: diskteki bir klasörün fiziksel yolu
+  </li>
+  <li><b>/vpath</b>: önceki fiziksel klasöre atanan sanal klasör. Yukarıdaki yardım panelindeki [Example] örneğinde belirtilenden farklı olarak, sözdiziminin /path=yol değil, /vpath:yol olduğuna dikkat edilmelidir.
+  </li>
+</ul>
+
+<p>[demo1.aspx] dosyasını şu klasöre yerleştirelim: </p>
+<p><img src="images/100000000000014A0000004F293092FD.png" width="330" height="79" style="width:8.728cm;height:2.088cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014A0000004F293092FD.png" /></p>
+<p>[d:\data\devel\webmatrix] fiziksel klasörünü [/webmatrix] sanal klasörüyle ilişkilendirelim. Web sunucusu şu şekilde başlatılabilir:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver /port:100 /path:&quot;d:\data\devel\webmatrix&quot; /vpath:&quot;/webmatrix&quot;
+</code></pre></div>
+<p>Böylece Cassini sunucusu etkin hale gelir ve simgesi görev çubuğunda görünür. Simgeye çift tıklandığında:</p>
+<p><img src="images/10000000000001A8000000DF096B245B.png" width="339" height="178" style="width:8.968cm;height:4.718cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A8000000DF096B245B.png" /></p>
+<p>Sunucuyu başlatma ayarlarını görebilirsiniz. Ayrıca, [Stop] web sunucusunu durdurma veya [Restart] web sunucusunu yeniden başlatma seçeneği de mevcuttur. [Root URL] bağlantısına tıklandığında, sunucunun web dizin yapısının kök dizini bir tarayıcıda görüntülenir:</p>
+<p><img src="images/10000000000001C3000000E9014D2A3A.png" width="361" height="186" style="width:9.541cm;height:4.928cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C3000000E9014D2A3A.png" /></p>
+<p>[demos] bağlantısını takip edelim:</p>
+<p><img src="images/10000000000001D6000000E22471000D.png" width="376" height="181" style="width:9.948cm;height:4.778cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D6000000E22471000D.png" /></p>
+<p>ardından [demo1.aspx] bağlantısını:</p>
+<p><img src="images/1000000000000219000000849C35A808.png" width="429" height="105" style="width:11.358cm;height:2.789cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000219000000849C35A808.png" /></p>
+<p>Görüldüğü gibi, fiziksel klasör P=[d:\data\devel\webmatrix], sanal klasör V=[/webmatrix] ile eşleştirilmişse ve sunucu 100 numaralı bağlantı noktasında çalışıyorsa, fiziksel olarak [P\demos] içinde bulunan [demo1.aspx] web sayfasına, URL ve [http://localhost:100/V/demos/demo1.aspx] aracılığıyla yerel olarak erişilebilecektir.</p>
+<p>Cassini sunucusunu başlatmak için DOS penceresinden geçmek zorunda kalmamak amacıyla, sunucunun yürütülebilir dosyasına aşağıdaki özelliklere benzer bir kısayol oluşturulabilir:</p>
+<p><img src="images/1000000000000162000000F01B69943F.png" width="283" height="192" style="width:7.488cm;height:5.078cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000162000000F01B69943F.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>Cible
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&quot;C:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812\WebServer.exe&quot; /port:80 /path:&quot;D:\data\serge\travail\2004-2005\aspnet\webarticles-010405\version3\web&quot; /vpath:&quot;/webarticles&quot;</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>Démarrer dans
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&quot;C:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&quot;</div></td></tr></table>
+
+<p><span id="refnumpara62207452231679" name="refnumpara62207452231679" class="odt-bookmark-anchor"></span></p>
+<h2 id="33-springi-nerede-bulabilirim">3.3. <span style="color: #4f81bd">Spring&#x27;i nerede bulabilirim?</span></h2>
+<p>Spring&#x27;in ana sitesi [http://www.springframework.org/]&#x27;tir. Bu, Java sürümünün sitesidir. Geliştirme aşamasında olan (.NET) sürüm (Nisan 2005) [http://www.springframework.net/] adresinde bulunur.</p>
+<p><img src="images/100000000000024C000000FE6C7B1B5C.png" width="588" height="254" style="width:15.556cm;height:6.719cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024C000000FE6C7B1B5C.png" /></p>
+<p>İndirme sitesi [SourceForge] adresindedir:</p>
+<p><img src="images/10000000000000FD00000072F66EC4CE.png" width="253" height="114" style="width:6.692cm;height:3.014cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FD00000072F66EC4CE.png" /></p>
+<p>Yukarıdaki zip dosyasını indirdikten sonra, dosyayı açın:</p>
+<p><img src="images/1000000000000121000000E3DA222279.png" width="289" height="227" style="width:7.645cm;height:6.004cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000121000000E3DA222279.png" /></p>
+<p>Bu belgede, yalnızca [bin] klasörünün içeriğini kullandık:</p>
+<p><img src="images/10000000000001430000004EE3173F0F.png" width="323" height="78" style="width:8.543cm;height:2.064cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001430000004EE3173F0F.png" /></p>
+<p>Spring kullanan bir Visual Studio projesinde, sistematik olarak iki şey yapmanız gerekir:</p>
+<ul>
+  <li>yukarıdaki dosyaları projenin [bin] klasörüne yerleştirmek
+  </li>
+  <li>Projeye [Spring.Core.dll] derlemesine bir referans eklemek
+  </li>
+</ul>
+
+<p><span id="refheadingtoc62204452231679" name="refheadingtoc62204452231679" class="odt-bookmark-anchor"></span></p>
+<h2 id="34-nuniti-nereden-bulabilirim">3.4. <span style="color: #4f81bd">Nunit&#x27;i nereden bulabilirim?</span></h2>
+<p>Nunit&#x27;in ana web sitesi [http://www.nunit.org/]&#x27;tir. Nisan 2005 itibarıyla mevcut sürüm 2.2.0&#x27;dır:</p>
+<p><img src="images/1000000000000290000000CBDD474B0A.png" width="656" height="203" style="width:17.353cm;height:5.369cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000290000000CBDD474B0A.png" /></p>
+<p>Bu sürümü indirin ve kurun. Kurulum, test amaçlı grafik sürümünün bulunduğu bir klasör oluşturur:</p>
+<p>İlginç olan kısım ise [bin] klasöründe yer almaktadır:</p>
+<p><img src="images/100000000000007A00000049BCD87A2C.png" width="122" height="73" style="width:3.226cm;height:1.93cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000007A00000049BCD87A2C.png" /></p>
+<p><img src="images/10000000000000AA000001495C2011F1.png" width="170" height="329" style="width:4.496cm;height:8.701cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000AA000001495C2011F1.png" /></p>
+<p>Yukarıdaki ok, grafiksel test yardımcı programını göstermektedir. Kurulum ayrıca Visual Studio derleme deposuna yeni öğeler eklemiştir; bunları şimdi inceleyeceğiz.</p>
+<p>Aşağıdaki Visual Studio projesini oluşturalım:</p>
+<p><img src="images/10000000000000BB000000AECC96C4FF.png" width="150" height="139" style="width:3.958cm;height:3.678cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000BB000000AECC96C4FF.png" /></p>
+<p>Test edilen sınıf [Personne.vb] dosyasındadır:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">Personne</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">     </span><span class="c">&#39; özel alanlar</span>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">    </span><span class="k">Private</span><span class="w"> </span><span class="n">_nom</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">    </span><span class="k">Private</span><span class="w"> </span><span class="n">_age</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>
+<a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="w">     </span><span class="c">&#39; varsayılan oluşturucu</span>
+<a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">()</span>
+<a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a>
+<a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a><span class="w">     </span><span class="c">&#39; özel alanlarla ilişkili özellikler</span>
+<a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">nom</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
+<a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a><span class="w">        </span><span class="k">Get</span>
+<a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a><span class="w">            </span><span class="k">Return</span><span class="w"> </span><span class="n">_nom</span>
+<a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Get</span>
+<a id="__codelineno-13-16" name="__codelineno-13-16" href="#__codelineno-13-16"></a><span class="w">        </span><span class="k">Set</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">Value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span>
+<a id="__codelineno-13-17" name="__codelineno-13-17" href="#__codelineno-13-17"></a><span class="w">            </span><span class="n">_nom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Value</span>
+<a id="__codelineno-13-18" name="__codelineno-13-18" href="#__codelineno-13-18"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Set</span>
+<a id="__codelineno-13-19" name="__codelineno-13-19" href="#__codelineno-13-19"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Property</span>
+<a id="__codelineno-13-20" name="__codelineno-13-20" href="#__codelineno-13-20"></a>
+<a id="__codelineno-13-21" name="__codelineno-13-21" href="#__codelineno-13-21"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">age</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
+<a id="__codelineno-13-22" name="__codelineno-13-22" href="#__codelineno-13-22"></a><span class="w">        </span><span class="k">Get</span>
+<a id="__codelineno-13-23" name="__codelineno-13-23" href="#__codelineno-13-23"></a><span class="w">            </span><span class="k">Return</span><span class="w"> </span><span class="n">_age</span>
+<a id="__codelineno-13-24" name="__codelineno-13-24" href="#__codelineno-13-24"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Get</span>
+<a id="__codelineno-13-25" name="__codelineno-13-25" href="#__codelineno-13-25"></a><span class="w">        </span><span class="k">Set</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">Value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span>
+<a id="__codelineno-13-26" name="__codelineno-13-26" href="#__codelineno-13-26"></a><span class="w">            </span><span class="n">_age</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Value</span>
+<a id="__codelineno-13-27" name="__codelineno-13-27" href="#__codelineno-13-27"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Set</span>
+<a id="__codelineno-13-28" name="__codelineno-13-28" href="#__codelineno-13-28"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Property</span>
+<a id="__codelineno-13-29" name="__codelineno-13-29" href="#__codelineno-13-29"></a>
+<a id="__codelineno-13-30" name="__codelineno-13-30" href="#__codelineno-13-30"></a><span class="w">     </span><span class="c">&#39; kimlik dizesi</span>
+<a id="__codelineno-13-31" name="__codelineno-13-31" href="#__codelineno-13-31"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Overrides</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">tostring</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
+<a id="__codelineno-13-32" name="__codelineno-13-32" href="#__codelineno-13-32"></a><span class="w">        </span><span class="k">Return</span><span class="w"> </span><span class="kt">String</span><span class="p">.</span><span class="n">Format</span><span class="p">(</span><span class="s">&quot;[{0},{1}]&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">nom</span><span class="p">,</span><span class="w"> </span><span class="n">age</span><span class="p">)</span>
+<a id="__codelineno-13-33" name="__codelineno-13-33" href="#__codelineno-13-33"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span>
+<a id="__codelineno-13-34" name="__codelineno-13-34" href="#__codelineno-13-34"></a>
+<a id="__codelineno-13-35" name="__codelineno-13-35" href="#__codelineno-13-35"></a><span class="w">     </span><span class="c">&#39; init yöntemi</span>
+<a id="__codelineno-13-36" name="__codelineno-13-36" href="#__codelineno-13-36"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">init</span><span class="p">()</span>
+<a id="__codelineno-13-37" name="__codelineno-13-37" href="#__codelineno-13-37"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;init personne {0}&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">Me</span><span class="p">.</span><span class="n">ToString</span><span class="p">)</span>
+<a id="__codelineno-13-38" name="__codelineno-13-38" href="#__codelineno-13-38"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-13-39" name="__codelineno-13-39" href="#__codelineno-13-39"></a>
+<a id="__codelineno-13-40" name="__codelineno-13-40" href="#__codelineno-13-40"></a><span class="w">     </span><span class="c">&#39; kapatma yöntemi</span>
+<a id="__codelineno-13-41" name="__codelineno-13-41" href="#__codelineno-13-41"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span>
+<a id="__codelineno-13-42" name="__codelineno-13-42" href="#__codelineno-13-42"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;destroy personne {0}&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">Me</span><span class="p">.</span><span class="n">ToString</span><span class="p">)</span>
+<a id="__codelineno-13-43" name="__codelineno-13-43" href="#__codelineno-13-43"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-13-44" name="__codelineno-13-44" href="#__codelineno-13-44"></a>
+<a id="__codelineno-13-45" name="__codelineno-13-45" href="#__codelineno-13-45"></a><span class="k">End</span><span class="w"> </span><span class="k">Class</span>
+</code></pre></div>
+<p>Test sınıfı [NunitTestPersonne-1.vb]&#x27;tedir:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">NUnit.Framework</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>
+<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="na">&lt;TestFixture()&gt;</span><span class="w"> </span>_
+<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">NunitTestPersonne</span>
+<a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>
+<a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="w">     </span><span class="c">&#39; test edilen nesne</span>
+<a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="w">    </span><span class="k">Private</span><span class="w"> </span><span class="n">personne1</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">Personne</span>
+<a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a>
+<a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">SetUp</span><span class="p">()</span><span class="o">&gt;</span><span class="w"> </span>_
+<a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">init</span><span class="p">()</span>
+<a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a><span class="w">         </span><span class="c">&#39; Personne nesnesinin bir örneği oluşturulur</span>
+<a id="__codelineno-14-13" name="__codelineno-14-13" href="#__codelineno-14-13"></a><span class="w">        </span><span class="n">personne1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">New</span><span class="w"> </span><span class="n">Personne</span>
+<a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a><span class="w">         </span><span class="c">&#39; günlük</span>
+<a id="__codelineno-14-15" name="__codelineno-14-15" href="#__codelineno-14-15"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;setup test&quot;</span><span class="p">)</span>
+<a id="__codelineno-14-16" name="__codelineno-14-16" href="#__codelineno-14-16"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-14-17" name="__codelineno-14-17" href="#__codelineno-14-17"></a>
+<a id="__codelineno-14-18" name="__codelineno-14-18" href="#__codelineno-14-18"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">Test</span><span class="p">()</span><span class="o">&gt;</span><span class="w"> </span>_
+<a id="__codelineno-14-19" name="__codelineno-14-19" href="#__codelineno-14-19"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">demo</span><span class="p">()</span>
+<a id="__codelineno-14-20" name="__codelineno-14-20" href="#__codelineno-14-20"></a><span class="w">         </span><span class="c">&#39; ekran günlüğü</span>
+<a id="__codelineno-14-21" name="__codelineno-14-21" href="#__codelineno-14-21"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;début test&quot;</span><span class="p">)</span>
+<a id="__codelineno-14-22" name="__codelineno-14-22" href="#__codelineno-14-22"></a><span class="w">         </span><span class="c">&#39; person1&#39;i başlatma</span>
+<a id="__codelineno-14-23" name="__codelineno-14-23" href="#__codelineno-14-23"></a><span class="w">        </span><span class="k">With</span><span class="w"> </span><span class="n">personne1</span>
+<a id="__codelineno-14-24" name="__codelineno-14-24" href="#__codelineno-14-24"></a><span class="w">            </span><span class="p">.</span><span class="n">nom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;paul&quot;</span>
+<a id="__codelineno-14-25" name="__codelineno-14-25" href="#__codelineno-14-25"></a><span class="w">            </span><span class="p">.</span><span class="n">age</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10</span>
+<a id="__codelineno-14-26" name="__codelineno-14-26" href="#__codelineno-14-26"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">With</span>
+<a id="__codelineno-14-27" name="__codelineno-14-27" href="#__codelineno-14-27"></a><span class="w">         </span><span class="c">&#39; testler</span>
+<a id="__codelineno-14-28" name="__codelineno-14-28" href="#__codelineno-14-28"></a><span class="w">        </span><span class="n">Assert</span><span class="p">.</span><span class="n">AreEqual</span><span class="p">(</span><span class="s">&quot;paul&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">personne1</span><span class="p">.</span><span class="n">nom</span><span class="p">)</span>
+<a id="__codelineno-14-29" name="__codelineno-14-29" href="#__codelineno-14-29"></a><span class="w">        </span><span class="n">Assert</span><span class="p">.</span><span class="n">AreEqual</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="n">personne1</span><span class="p">.</span><span class="n">age</span><span class="p">)</span>
+<a id="__codelineno-14-30" name="__codelineno-14-30" href="#__codelineno-14-30"></a><span class="w">         </span><span class="c">&#39; ekran günlüğü</span>
+<a id="__codelineno-14-31" name="__codelineno-14-31" href="#__codelineno-14-31"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;fin test&quot;</span><span class="p">)</span>
+<a id="__codelineno-14-32" name="__codelineno-14-32" href="#__codelineno-14-32"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-14-33" name="__codelineno-14-33" href="#__codelineno-14-33"></a>
+<a id="__codelineno-14-34" name="__codelineno-14-34" href="#__codelineno-14-34"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">TearDown</span><span class="p">()</span><span class="o">&gt;</span><span class="w"> </span>_
+<a id="__codelineno-14-35" name="__codelineno-14-35" href="#__codelineno-14-35"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">destroy</span><span class="p">()</span>
+<a id="__codelineno-14-36" name="__codelineno-14-36" href="#__codelineno-14-36"></a><span class="w">         </span><span class="c">&#39; izleme</span>
+<a id="__codelineno-14-37" name="__codelineno-14-37" href="#__codelineno-14-37"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;teardown test&quot;</span><span class="p">)</span>
+<a id="__codelineno-14-38" name="__codelineno-14-38" href="#__codelineno-14-38"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-14-39" name="__codelineno-14-39" href="#__codelineno-14-39"></a>
+<a id="__codelineno-14-40" name="__codelineno-14-40" href="#__codelineno-14-40"></a><span class="k">End</span><span class="w"> </span><span class="k">Class</span>
+</code></pre></div>
+<p>Dikkat edilmesi gereken birkaç nokta vardır:</p>
+<ul>
+  <li>yöntemler &lt;Setup()&gt;, &lt;TearDown()&gt; gibi özniteliklere sahiptir...
+  </li>
+  <li>Bu özniteliklerin tanınabilmesi için:
+    <ul>
+      <li>projenin [nunit.framework.dll] derlemesine referans vermesi
+      </li>
+      <li>test sınıfı, [NUnit.Framework] ad alanını içermelidir
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p>Referans, Çözüm Gezgini&#x27;nde [References] öğesine sağ tıklanarak eklenir:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000C3000000ACA85DC4E9.png" width="156" height="138" style="display:inline-block; margin:4px;width:4.128cm;height:3.641cm;" class="odt-zoomable" data-zoom-src="images/10000000000000C3000000ACA85DC4E9.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000C10000005E3DA93E5B.png" width="193" height="94" style="display:inline-block; margin:4px;width:5.105cm;height:2.485cm;" class="odt-zoomable" data-zoom-src="images/10000000000000C10000005E3DA93E5B.png" /></td></tr></table>
+
+<p><img src="images/1000000000000232000000A4F106777B.png" width="562" height="164" style="width:14.868cm;height:4.337cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000232000000A4F106777B.png" /></p>
+<p>[Nunit] kurulumunun başarıyla tamamlanması durumunda, [nunit.framework.dll] derlemesi önerilen listede yer almalıdır. Derlemeyi projeye eklemek için üzerine çift tıklamanız yeterlidir:</p>
+<p><img src="images/10000000000000C0000000AC52CEBAF8.png" width="192" height="172" style="width:5.078cm;height:4.551cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C0000000AC52CEBAF8.png" /></p>
+<p>Bu işlem tamamlandıktan sonra, [NunitTestPersonne] test sınıfı, [NUnit.Framework] ad alanını içe aktarmalıdır:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">NUnit.Framework</span>
+</code></pre></div>
+<p>Ardından, [NunitTestPersonne] test sınıfının öznitelikleri tanınmalıdır.</p>
+<ul>
+  <li>&lt;Test()&gt; özniteliği, test edilecek bir yöntemi belirtir
+  </li>
+  <li>&lt;Setup()&gt; özniteliği, test edilen her yöntemden önce çalıştırılacak yöntemi belirtir
+  </li>
+  <li>&lt;TearDown()&gt; özniteliği, test edilen her yöntemin ardından çalıştırılacak yöntemi belirtir
+  </li>
+  <li><b>Assert.AreEqual</b> yöntemi, iki entités.Il&#x27;in eşitliğini test etmeye yarar; <b>Assert.xx</b> türünde birçok başka yöntem de mevcuttur.
+  </li>
+  <li>NUnit yardımcı programı, bir [Assert] yöntemi başarısız olur olmaz test edilen yöntemin yürütülmesini durdurur ve bir hata mesajı görüntüler. Aksi takdirde bir başarı mesajı görüntüler.
+  </li>
+</ul>
+
+<p>Projemizi bir DLL oluşturacak şekilde yapılandıralım:</p>
+<p><img src="images/1000000000000130000000CDDB7B18BF.png" width="304" height="205" style="width:8.042cm;height:5.422cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000130000000CDDB7B18BF.png" /></p>
+<p>Oluşturulan DLL, [nunit-demos-1.dll] olarak adlandırılacak ve varsayılan olarak projenin [bin] klasörüne yerleştirilecektir. Projemizi derleyelim. [bin] klasöründe şunları elde ederiz:</p>
+<p><img src="images/10000000000000810000003D57B3268D.png" width="129" height="61" style="width:3.411cm;height:1.612cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000810000003D57B3268D.png" /></p>
+<p>Şimdi Nunit grafik test yardımcı programını çalıştıralım. Bu programın &lt;Nunit&gt;\bin klasöründe bulunduğunu ve adının [nunit-gui.exe] olduğunu hatırlayalım. &lt;Nunit&gt;, [Nunit]&#x27;in kurulum klasörünü ifade eder. Aşağıdaki arayüz karşımıza çıkar:</p>
+<p><img src="images/1000000000000245000000A96481ADAD.png" width="465" height="135" style="width:12.3cm;height:3.581cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000245000000A96481ADAD.png" /></p>
+<p>Projemizdeki DLL ve [nunit-demos-1.dll] dosyalarını yüklemek için [File/Open] menü seçeneğini kullanalım:</p>
+<p><img src="images/1000000000000366000000A60EB520A5.png" width="680" height="130" style="width:17.995cm;height:3.433cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000366000000A60EB520A5.png" /></p>
+<p>[Nunit], yüklenen DLL dosyasında bulunan test sınıflarını otomatik olarak algılayabilir. Burada, [NunitTestPersonne] sınıfını bulur. Ardından, &lt;Test()&gt; özniteliğine sahip olan sınıfın tüm yöntemlerini görüntüler. [Run] düğmesi, seçilen nesne üzerinde testleri başlatmaya yarar. Seçilen nesne [NunitTestPersonne] sınıfı ise, görüntülenen tüm yöntemler test edilir. Belirli bir yöntemin test edilmesini, o yöntemi seçip [Run] ile çalıştırılmasını talep ederek sağlayabilirsiniz. Şimdi sınıfın çalıştırılmasını talep edelim:</p>
+<p><img src="images/1000000000000244000000EDF63FB623.png" width="580" height="237" style="width:15.342cm;height:6.271cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000244000000EDF63FB623.png" /></p>
+<p>Bir yöntemin testi başarılı olduğunda, sol pencerede yöntemin yanında yeşil bir nokta görünür. Test başarısız olduğunda ise kırmızı bir nokta görünür.</p>
+<p>Sağdaki [Console.Out] penceresi, test edilen yöntemlerin ürettiği ekran görüntülerini gösterir. Burada, bir testin seyrini takip etmek istedik:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-16-1">1</a></span>
+<span class="normal"><a href="#__codelineno-16-2">2</a></span>
+<span class="normal"><a href="#__codelineno-16-3">3</a></span>
+<span class="normal"><a href="#__codelineno-16-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1"></a>setup test
+<a id="__codelineno-16-2" name="__codelineno-16-2"></a>début test
+<a id="__codelineno-16-3" name="__codelineno-16-3"></a>fin test
+<a id="__codelineno-16-4" name="__codelineno-16-4"></a>teardown test
+</code></pre></div></td></tr></table></div>
+<ul>
+  <li>1. satır, &lt;Setup()&gt; öznitelik yönteminin testten önce yürütüldüğünü gösterir
+  </li>
+  <li>2-3. satırlar, test edilen [demo] yöntemi tarafından üretilmiştir (yukarıdaki koda bakın)
+  </li>
+  <li>4. satır, &lt;TearDown()&gt; öznitelik yönteminin testten sonra yürütüldüğünü gösterir
+  </li>
+</ul>
+
+<p><span id="firebird" name="firebird" class="odt-bookmark-anchor"></span></p>
+<h2 id="35-firebird-sinde-sgbd-nerede-bulunur">3.5. <span style="color: #4f81bd"><strong>Firebird&#x27;</strong> <strong>&#x27;sinde SGBD nerede bulunur?</strong></span></h2>
+<p>Firebird&#x27;ün ana web sitesi [http://firebird.sourceforge.net/]&#x27;tir. İndirme sayfasında şu bağlantılar bulunmaktadır (Nisan 2005):</p>
+<p><img src="images/100000000000029C000001F5CFB40258.png" width="467" height="351" style="width:12.368cm;height:9.28cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029C000001F5CFB40258.png" /></p>
+<p>Aşağıdaki öğeleri indireceğiz:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>firebird-win32
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Windows için SGBD</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>firebird-net-provider
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">NET sürücüsüne, ODBC sürücüsü kullanılmadan erişim sağlayan bir sınıf kütüphanesi.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>firebird-ODBC-driver
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Firebird&#x27;ün ODBC sürücüsü</div></td></tr></table>
+
+<p>Bu bileşenleri kurun. SGBD, içeriği aşağıdakine benzer bir klasöre kurulur:</p>
+<p><img src="images/100000000000016C000000F954F34DD9.png" width="291" height="199" style="width:7.698cm;height:5.271cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016C000000F954F34DD9.png" /></p>
+<p>İkili dosyalar [bin] klasöründedir:</p>
+<p><img src="images/10000000000000980000018EB6B815A2.png" width="107" height="279" style="width:2.819cm;height:7.37cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000980000018EB6B815A2.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>fbguard.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">SGBD dosyasını başlatmaya/durdurmaya yarar</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>isql.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">veritabanlarını yönetmeye olanak tanıyan istemci</div></td></tr></table>
+
+<p>Varsayılan olarak, SGBD yöneticisinin adı [SYSDBA] ve şifresi [masterkey]&#x27;tir. [Démarrer]&#x27;e aşağıdaki menüler eklenmiştir:</p>
+<p><img src="images/10000000000000B50000005C44F7E193.png" width="181" height="92" style="width:4.787cm;height:2.432cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000B50000005C44F7E193.png" /></p>
+<p>[Firebird Guardian] seçeneği, SGBD&#x27;i başlatmaya/durdurmaya yarar. Başlatıldıktan sonra, SGBD simgesi Windows görev çubuğunda kalır:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000340000002BBE55685B.png" width="52" height="43" style="display:inline-block; margin:4px;width:1.376cm;height:1.138cm;" class="odt-zoomable" data-zoom-src="images/10000000000000340000002BBE55685B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000B1000000517CF578E2.png" width="177" height="81" style="display:inline-block; margin:4px;width:4.681cm;height:2.141cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B1000000517CF578E2.png" /></td></tr></table>
+
+<p>[isql.exe] komut satırı istemcisi ile Firebird veritabanları oluşturmak ve yönetmek için, ürünle birlikte [doc] klasöründe bulunan belgeleri okumanız gerekir. Firebird ile çalışmanın daha hızlı bir yolu, bir grafik istemci kullanmaktır. Bu tür bir istemci, bir sonraki paragrafta açıklanan IB-Expert&#x27;tir.</p>
+<p><span id="ibexpert" name="ibexpert" class="odt-bookmark-anchor"></span></p>
+<h2 id="36-ib-experti-nereden-bulabilirim">3.6. <span style="color: #4f81bd"><strong>IB-</strong> <strong>Expert&#x27;i nereden bulabilirim?</strong></span></h2>
+<p>Firebird&#x27;ün ana web sitesi [http://www.ibexpert.com/]&#x27;tir. İndirme sayfasında aşağıdaki bağlantılar bulunmaktadır:</p>
+<p><img src="images/10000000000001D0000001AC51C2A46D.png" width="325" height="300" style="width:8.588cm;height:7.929cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D0000001AC51C2A46D.png" /></p>
+<p>Ücretsiz sürüm olan [Personal Edition]&#x27;i seçin. Bu sürüm indirilip kurulduktan sonra, aşağıdakine benzer bir klasör elde edersiniz:</p>
+<p><img src="images/100000000000017200000145CD603301.png" width="259" height="227" style="width:6.847cm;height:6.018cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017200000145CD603301.png" /></p>
+<p>Yürütülebilir dosya [ibexpert.exe]&#x27;tir. Normalde [Démarrer] menüsünde bir kısayol bulunur:</p>
+<p><img src="images/10000000000001B200000058D089D858.png" width="304" height="62" style="width:8.04cm;height:1.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B200000058D089D858.png" /></p>
+<p>IBExpert başlatıldığında aşağıdaki pencere görüntülenir:</p>
+<p><img src="images/100000000000011C000000C2791DD7B5.png" width="199" height="136" style="width:5.258cm;height:3.59cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011C000000C2791DD7B5.png" /></p>
+<p>Bir veritabanı oluşturmak için [Database/Create Database] seçeneğini kullanalım:</p>
+<p><img src="images/10000000000001F600000143F5D8FF25.png" width="351" height="226" style="width:9.297cm;height:5.98cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F600000143F5D8FF25.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>Server
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[local] veya [remote] olabilir. Burada sunucumuz [IBExpert] ile aynı makinede bulunuyor. Bu nedenle [local]&#x27;i seçiyoruz</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Database
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Veritabanı dosyasını belirtmek için açılır menüdeki [dossier] türündeki düğmeyi kullanın. Firebird, tüm veritabanını tek bir dosyaya yerleştirir. Bu, Firebird’ün en önemli avantajlarından biridir. Veritabanını bir bilgisayardan diğerine, dosyayı basitçe kopyalayarak taşıyabilirsiniz. [.gdb] uzantısı otomatik olarak eklenir.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>Username
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>SYSDBA, </b>mevcut Firebird dağıtımlarının varsayılan yöneticisidir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>Password
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>masterkey</b>, mevcut Firebird dağıtımlarının SYSDBA yöneticisinin şifresidir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>Dialect
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Kullanılacak lehçe SQL&#x27;tir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>Register Database
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Bu kutucuk işaretlendiğinde, IBExpert veritabanı oluşturulduktan sonra oluşturulan veritabanına bir bağlantı gösterecektir</div></td></tr></table>
+
+<p>Oluşturma düğmesi [OK]&#x27;e tıkladığınızda aşağıdaki uyarıyı alırsanız:</p>
+<p><img src="images/100000000000016100000081ABF4648E.png" width="247" height="90" style="width:6.541cm;height:2.388cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016100000081ABF4648E.png" /></p>
+<p>bu, Firebird&#x27;ü başlatmadığınız anlamına gelir. Firebird&#x27;ü başlatın. Yeni bir pencere açılır:</p>
+<p><img src="images/10000000000002BF00000122360041C0.png" width="492" height="203" style="width:13.018cm;height:5.368cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002BF00000122360041C0.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>Server version
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[IBExpert], Interbase&#x27;den türetilmiş çeşitli SGBD dosyalarını yönetebilir. Yüklediğiniz Firebird sürümünü seçin</div></td></tr></table>
+
+<p><img src="images/10000000000001E300000044A1D6FA65.png" width="338" height="48" style="width:8.938cm;height:1.258cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E300000044A1D6FA65.png" /></p>
+<p>Bu yeni pencere [Register] tarafından onaylandıktan sonra şu sonuç elde edilir:</p>
+<p><img src="images/100000000000013A000000D07E511B2E.png" width="251" height="166" style="width:6.638cm;height:4.397cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013A000000D07E511B2E.png" /></p>
+<p>Oluşturulan veritabanına erişmek için bağlantısına çift tıklamanız yeterlidir. IBExpert, veritabanının özelliklerine erişim sağlayan bir ağaç yapısı gösterir:</p>
+<p><img src="images/100000000000013B000000FBEC216B48.png" width="220" height="176" style="width:5.83cm;height:4.65cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013B000000FBEC216B48.png" /></p>
+<p>Bir tablo oluşturalım. [Tables] üzerine sağ tıklayıp [New Table] seçeneğini seçin. Tablo özelliklerini tanımlama penceresi açılır:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002AF0000013E5FF3F2A6.png" width="344" height="159" style="display:inline-block; margin:4px;width:9.089cm;height:4.207cm;" class="odt-zoomable" data-zoom-src="images/10000000000002AF0000013E5FF3F2A6.png" /></td></tr></table>
+
+<p>Öncelikle, [1] giriş alanını kullanarak tabloya [ARTICLES] adını verelim:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000026400000128D6E782D2.png" width="306" height="148" style="display:inline-block; margin:4px;width:8.096cm;height:3.916cm;" class="odt-zoomable" data-zoom-src="images/100000000000026400000128D6E782D2.png" /></td></tr></table>
+
+<p>[2] giriş alanını kullanarak [ID] birincil anahtarını tanımlayalım:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000204000000D95F93A60F.png" width="258" height="109" style="display:inline-block; margin:4px;width:6.826cm;height:2.872cm;" class="odt-zoomable" data-zoom-src="images/1000000000000204000000D95F93A60F.png" /></td></tr></table>
+
+<p>Bir alan, alanın [PK] (Birincil Anahtar) alanına çift tıklanarak birincil anahtar olarak belirlenir. [3] düğmesini kullanarak alanlar ekleyelim:</p>
+<p><img src="images/1000000000000235000000E89CC75685.png" width="452" height="186" style="width:11.957cm;height:4.911cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000235000000E89CC75685.png" /></p>
+<p>Tanımımızı &quot;derlemedikçe&quot; tablo oluşturulmaz. Yukarıdaki [Compile] düğmesini kullanarak tablo tanımını tamamlayalım. IBExpert, tablo oluşturma sorgularını (SQL) hazırlar ve onay ister:</p>
+<p><img src="images/10000000000001F000000156BF4EB358.png" width="397" height="274" style="width:10.499cm;height:7.241cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F000000156BF4EB358.png" /></p>
+<p>İlginç bir şekilde, IBExpert, çalıştırdığı SQL sorgularını görüntüler. Bu, hem SQL dilini hem de muhtemelen kullanılan özel SQL lehçesini öğrenmeye olanak tanır. [Commit] düğmesi, devam eden işlemi onaylamaya, [Rollback] düğmesi ise iptal etmeye yarar. Burada [Commit] ile işlemi kabul ediyoruz. Bu işlem tamamlandıktan sonra, IBExpert oluşturulan tabloyu veritabanımızın dizin yapısına ekler:</p>
+<p><img src="images/100000000000013C0000010895A3EEDA.png" width="221" height="185" style="width:5.851cm;height:4.89cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013C0000010895A3EEDA.png" /></p>
+<p>Tabloya çift tıklayarak özelliklerine erişebiliriz:</p>
+<p><img src="images/100000000000024E000000C80B48A012.png" width="413" height="140" style="width:10.931cm;height:3.701cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024E000000C80B48A012.png" /></p>
+<p>[Constraints] paneli, tabloya yeni bütünlük kısıtlamaları eklememizi sağlar. Paneli açalım:</p>
+<p><img src="images/100000000000029300000059883C8C55.png" width="461" height="62" style="width:12.201cm;height:1.647cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029300000059883C8C55.png" /></p>
+<p>Oluşturduğumuz birincil anahtar kısıtlamasını burada görebiliriz. Başka kısıtlamalar da ekleyebiliriz:</p>
+<ul>
+  <li>yabancı anahtarlar [Foreign Keys]
+  </li>
+  <li>alan bütünlüğü kısıtlamaları [Checks]
+  </li>
+  <li>alan benzersizlik kısıtlamaları [Uniques]
+  </li>
+</ul>
+
+<p>Şunu belirtelim:</p>
+<ul>
+  <li>[ID, PRIX, STOCKACTUEL, STOKMINIMUM] alanlarının değeri &gt;0 olmalıdır
+  </li>
+  <li>[NOM] alanı boş olmamalı ve benzersiz olmalıdır
+  </li>
+</ul>
+
+<p>[Checks] panelini açalım ve kısıtlamaların tanımlandığı alana sağ tıklayarak yeni bir kısıtlama ekleyelim:</p>
+<p><img src="images/1000000000000160000000A5AD45096D.png" width="246" height="116" style="width:6.518cm;height:3.059cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000160000000A5AD45096D.png" /></p>
+<p>İstenen kısıtlamaları tanımlayalım:</p>
+<p><img src="images/10000000000000F6000000CC296F6CC5.png" width="197" height="163" style="width:5.211cm;height:4.32cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000F6000000CC296F6CC5.png" /></p>
+<p>Yukarıda, [NOM&lt;&gt;&#x27;&#x27;] kısıtlamasında tırnak işareti yerine iki apostrof kullanıldığına dikkat edin. Yukarıdaki [Compile] düğmesiyle bu kısıtlamaları derleyelim:</p>
+<p><img src="images/10000000000001EB000000E85058E006.png" width="343" height="162" style="width:9.088cm;height:4.299cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EB000000E85058E006.png" /></p>
+<p>Burada da IBExpert, yürüttüğü SQL sorgularını göstererek açıklayıcı bir yaklaşım sergiliyor. Şimdi, adın benzersiz olması gerektiğini belirtmek için [Constraints/Uniques] paneline geçelim:</p>
+<p><img src="images/10000000000001C3000000B94989C09B.png" width="316" height="130" style="width:8.348cm;height:3.431cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C3000000B94989C09B.png" /></p>
+<p>Kısıtlamayı tanımlayalım:</p>
+<p><img src="images/100000000000018B0000008A85D0443A.png" width="276" height="97" style="width:7.31cm;height:2.558cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018B0000008A85D0443A.png" /></p>
+<p>Derleyelim. Bu işlem tamamlandıktan sonra, [ARTICLES] tablosunun [DDL] panelini açalım: </p>
+<p><img src="images/1000000000000235000000587021FF84.png" width="452" height="70" style="width:11.957cm;height:1.857cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000235000000587021FF84.png" /></p>
+<p>Bu panel, tüm kısıtlamaları içeren tablonun oluşturulmasına ilişkin SQL kodunu verir. Bu kodu daha sonra tekrar çalıştırmak üzere bir komut dosyasına kaydedebiliriz:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="k">SET</span><span class="w"> </span><span class="k">SQL</span><span class="w"> </span><span class="n">DIALECT</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
+<a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="k">SET</span><span class="w"> </span><span class="k">NAMES</span><span class="w"> </span><span class="k">NONE</span><span class="p">;</span>
+<a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="p">(</span>
+<a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a><span class="w">    </span><span class="n">ID</span><span class="w">            </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a><span class="w">    </span><span class="n">NOM</span><span class="w">           </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a><span class="w">    </span><span class="n">PRIX</span><span class="w">          </span><span class="n">DOUBLE</span><span class="w"> </span><span class="k">PRECISION</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-29-7" name="__codelineno-29-7" href="#__codelineno-29-7"></a><span class="w">    </span><span class="n">STOCKACTUEL</span><span class="w">   </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-29-8" name="__codelineno-29-8" href="#__codelineno-29-8"></a><span class="w">    </span><span class="n">STOCKMINIMUM</span><span class="w">  </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span>
+<a id="__codelineno-29-9" name="__codelineno-29-9" href="#__codelineno-29-9"></a><span class="p">);</span>
+<a id="__codelineno-29-10" name="__codelineno-29-10" href="#__codelineno-29-10"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_ID</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-29-11" name="__codelineno-29-11" href="#__codelineno-29-11"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_PRIX</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">PRIX</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-29-12" name="__codelineno-29-12" href="#__codelineno-29-12"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_STOCKACTUEL</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">STOCKACTUEL</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-29-13" name="__codelineno-29-13" href="#__codelineno-29-13"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_STOCKMINIMUM</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">STOCKMINIMUM</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-29-14" name="__codelineno-29-14" href="#__codelineno-29-14"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_NOM</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">NOM</span><span class="o">&lt;&gt;</span><span class="s1">&#39;&#39;</span><span class="p">);</span>
+<a id="__codelineno-29-15" name="__codelineno-29-15" href="#__codelineno-29-15"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">UNQ_NOM</span><span class="w"> </span><span class="k">UNIQUE</span><span class="w"> </span><span class="p">(</span><span class="n">NOM</span><span class="p">);</span>
+<a id="__codelineno-29-16" name="__codelineno-29-16" href="#__codelineno-29-16"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">PK_ARTICLES</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="p">);</span>
+</code></pre></div>
+<p>Şimdi [ARTICLES] tablosuna veri girme zamanı. Bunun için [Data] panelini kullanalım:</p>
+<p><img src="images/10000000000001CC0000009C5D747458.png" width="318" height="113" style="width:8.408cm;height:2.977cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001CC0000009C5D747458.png" /></p>
+<p>Veriler, tablodaki her satırın giriş alanlarına çift tıklanarak girilir. [+] düğmesi ile yeni bir satır eklenir, [-] düğmesi ile bir satır silinir. Bu işlemler, [Commit Transaction] düğmesi ile onaylanan bir işlem içinde gerçekleştirilir. Bu onay yapılmazsa veriler kaybolur.</p>
+<p>IBExpert, SQL sorgularını [Tools/SQL Editor] veya [F12] seçeneği ile oluşturmaya olanak tanır. Böylece, sorguları çalıştırabileceğiniz gelişmiş bir SQL sorgu düzenleyicisine erişebilirsiniz. Sorgular kaydedilir ve böylece daha önce çalıştırılmış bir sorguya geri dönebilirsiniz. İşte bir örnek:</p>
+<p><img src="images/10000000000001A40000007268367E9D.png" width="313" height="82" style="width:8.28cm;height:2.17cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A40000007268367E9D.png" /></p>
+<p>Yukarıdaki [Execute] düğmesiyle SQL sorgusunu çalıştırıyoruz. Aşağıdaki sonucu elde ediyoruz:</p>
+<p><img src="images/100000000000017300000062A2B8745F.png" width="297" height="78" style="width:7.848cm;height:2.071cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017300000062A2B8745F.png" /></p>
+<p>Örneklerimizi burada sonlandıracağız. IBExpert-Firebird ikilisi, veritabanlarını öğrenmek için mükemmel bir seçimdir.</p>
+<p><span id="odbcfirebird" name="odbcfirebird" class="odt-bookmark-anchor"></span></p>
+<h2 id="37-surucusunu-yukleme-ve-kullanma-odbc-icin-firebird">3.7. <span style="color: #4f81bd">sürücüsünü yükleme ve kullanma ODBC için [Firebird]</span></h2>
+<h2 id="38-surucuyu-yukleme">3.8. <span style="color: #4f81bd">Sürücüyü yükleme</span></h2>
+<p>[Firebird] indirme sayfasındaki (<a href="#firebird"><u><span style="color: #0563c1">3.5.</span></u></a> paragraf) [firebird-odbc-provider] bağlantısı, bir ODBC sürücüsüne erişim sağlar. Bu sürücü kurulduktan sonra, kurulu ODBC sürücüleri listesinde görünür.</p>
+<h2 id="39-odbc-kaynag-olusturma">3.9. <span style="color: #4f81bd">ODBC kaynağı oluşturma</span></h2>
+<ul>
+  <li>[Démarrer -&gt; Paramètres -&gt; Outil de configuration -&gt; Outils d&#x27;administration -&gt; Sources de données ODBC] aracını başlatın:
+  </li>
+</ul>
+
+<p><img src="images/10000000000002300000004F5D5AC060.png" width="392" height="55" style="width:10.368cm;height:1.461cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002300000004F5D5AC060.png" /></p>
+<ul>
+  <li>Aşağıdaki pencere açılır:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001C9000000A624EE6794.png" width="320" height="116" style="width:8.46cm;height:3.067cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C9000000A624EE6794.png" /></p>
+<ul>
+  <li>[Add] adında yeni bir sistem veri kaynağı ekleyelim ([System DSN] paneli); bunu bir önceki paragrafta oluşturduğumuz Firebird veritabanıyla ilişkilendireceğiz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001C0000000908EA3F24F.png" width="314" height="101" style="width:8.301cm;height:2.671cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C0000000908EA3F24F.png" /></p>
+<ul>
+  <li>öncelikle kullanılacak sürücüyü ODBC belirtmemiz gerekiyor. Yukarıda, Firebird sürücüsünü seçip [Terminer]&#x27;i yapıyoruz. Ardından Firebird sürücüsü ODBC&#x27;in sihirbazı devreye giriyor:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001680000015EDB63A521.png" width="252" height="245" style="width:6.668cm;height:6.481cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001680000015EDB63A521.png" /></p>
+<ul>
+  <li>Çeşitli alanları dolduruyoruz:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000166000000EB91DB777F.png" width="251" height="164" style="width:6.629cm;height:4.35cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000166000000EB91DB777F.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>DSN [demo-odbc-firebird]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">kaynağın adı DSN (ODBC) - herhangi bir isim olabilir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>Database [D:\..\DBARTICLES.GDB]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Kullanılacak Firebird dosyasının adı BD - ilgili .gbd dosyasını belirtmek için [Browse] kullanın</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>Database Account [SYSDBA]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">veritabanına bağlanmak için kullanılacak kimlik</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>Password [masterkey]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">bu kullanıcı adıyla ilişkili şifre</div></td></tr></table>
+
+<p>[Test connection] düğmesi, girdiğimiz bilgilerin geçerliliğini kontrol etmemizi sağlar. Bu düğmeyi kullanmadan önce, SGBD ve [Firebird] komutlarını çalıştırın:</p>
+<p><img src="images/100000000000010E000000715EB8CF57.png" width="189" height="79" style="width:5.001cm;height:2.088cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010E000000715EB8CF57.png" /></p>
+<ul>
+  <li>ODBC sihirbazını onaylayın; bunun için [OK] adımını gerektiği kadar tekrarlayın
+  </li>
+</ul>
+
+<p><span id="testersourceodbc" name="testersourceodbc" class="odt-bookmark-anchor"></span></p>
+<h2 id="310-odbc-kaynagn-test-edin">3.10. <span style="color: #4f81bd">ODBC kaynağını test edin</span></h2>
+<p>Bir kaynağın düzgün çalışıp çalışmadığını kontrol etmenin çeşitli yolları vardır ODBC. Burada Excel&#x27;i kullanacağız:</p>
+<p><img src="images/10000000000002FE0000011C4766F8B1.png" width="536" height="199" style="width:14.189cm;height:5.258cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002FE0000011C4766F8B1.png" /></p>
+<ul>
+  <li>Yukarıdaki [Données -&gt; Données externes -&gt; Créer une requête] seçeneğini kullanalım. Veri kaynağı tanımlama sihirbazının ilk penceresi açılır. [Bases de données] paneli, bilgisayarda şu anda tanımlanmış olan ODBC kaynaklarını listeler:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001C40000008759047E8D.png" width="362" height="108" style="width:9.571cm;height:2.858cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C40000008759047E8D.png" /></p>
+<ul>
+  <li>Az önce oluşturduğumuz ODBC [odbc-firebird-articles] kaynağını seçelim ve [OK] ile bir sonraki adıma geçelim:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A8000000BBB5B02067.png" width="297" height="131" style="width:7.848cm;height:3.461cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A8000000BBB5B02067.png" /></p>
+<ul>
+  <li>Bu pencerede, ODBC kaynağında bulunan tablolar ve sütunlar listelenmektedir. Tablonun tamamını alalım:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A1000000A4D05B6723.png" width="292" height="115" style="width:7.721cm;height:3.037cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A1000000A4D05B6723.png" /></p>
+<ul>
+  <li>[Suivant] ile bir sonraki adıma geçelim:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A9000000A390F267F9.png" width="297" height="114" style="width:7.869cm;height:3.02cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A9000000A390F267F9.png" /></p>
+<ul>
+  <li>Bu adımda verileri filtreleyebiliriz. Burada herhangi bir filtreleme yapmadan bir sonraki adıma geçiyoruz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001760000008A11A9838F.png" width="262" height="97" style="width:6.929cm;height:2.558cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001760000008A11A9838F.png" /></p>
+<ul>
+  <li>Bu adım, verileri sıralamamıza olanak tanır. Bunu yapmayacağız ve bir sonraki adıma geçelim:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001F10000009660A83120.png" width="348" height="105" style="width:9.199cm;height:2.778cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F10000009660A83120.png" /></p>
+<ul>
+  <li>Son adımda verilerle ne yapmak istediğimiz sorulur. Burada verileri Excel&#x27;e aktarıyoruz:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000174000000A73256E8B1.png" width="260" height="117" style="width:6.89cm;height:3.089cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000174000000A73256E8B1.png" /></p>
+<ul>
+  <li>Burada Excel, alınan verileri nereye yerleştirmek istediğimizi sorar. Verileri, A1 hücresinden başlayarak aktif sayfaya yerleştiririz. Veriler daha sonra Excel sayfasına aktarılır:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000163000000569C910E63.png" width="284" height="69" style="width:7.511cm;height:1.819cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000163000000569C910E63.png" /></p>
+<p>Bir kaynağın geçerliliğini test etmenin başka yolları da vardır ODBC. Örneğin, URL [http://www.openoffice.org] adresinde bulunan ücretsiz OpenOffice paketini kullanabiliriz. İşte bir metin örneği: OpenOffice:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000194000000A116CB2AF7.png" width="283" height="113" style="display:inline-block; margin:4px;width:7.481cm;height:2.977cm;" class="odt-zoomable" data-zoom-src="images/1000000000000194000000A116CB2AF7.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015400000082E88D5673.png" width="238" height="91" style="display:inline-block; margin:4px;width:6.301cm;height:2.408cm;" class="odt-zoomable" data-zoom-src="images/100000000000015400000082E88D5673.png" /></td></tr></table>
+
+<ul>
+  <li>OpenOffice penceresinin sol tarafındaki bir simge, veri kaynaklarına erişim sağlar. Ardından arayüz değişerek veri kaynaklarını yönetme alanı açılır:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000117000000D40479A691.png" width="195" height="148" style="width:5.158cm;height:3.928cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000117000000D40479A691.png" /></p>
+<ul>
+  <li>Önceden tanımlanmış bir veri kaynağı vardır: [Bibliography]. Veri kaynakları alanına sağ tıklayarak, [Gérer les sources de données] seçeneğiyle yeni bir veri kaynağı oluşturabiliriz:
+  </li>
+</ul>
+
+<p><img src="images/100000000000011F0000009AA3A7F501.png" width="201" height="108" style="width:5.308cm;height:2.849cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011F0000009AA3A7F501.png" /></p>
+<ul>
+  <li>[Gestion des sources de données] sihirbazı, veri kaynakları oluşturmanıza olanak tanır. Veri kaynakları alanına sağ tıklayarak [Nouvelle source de données] seçeneğiyle yeni bir veri kaynağı oluşturabilirsiniz: 
+  </li>
+</ul>
+
+<p><img src="images/100000000000021400000095EE775B91.png" width="372" height="104" style="width:9.85cm;height:2.759cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021400000095EE775B91.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>Nom [odbc-firebird-articles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">İstediğiniz herhangi bir ad. Burada ODBC kaynağının adını kullandık</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>Type de BD [odbc]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">OpenOffice, BD&#x27;i JDBC, ODBC aracılığıyla veya doğrudan (MySQL, Dbase, ...) yönetebilir. Örneğimiz için ODBC seçilmelidir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>URL de la source de données
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Giriş alanının sağındaki düğme, makinedeki ODBC kaynaklarının listesine erişim sağlar. [odbc-firebird-articles] kaynağını seçiyoruz</div></td></tr></table>
+
+<ul>
+  <li>[ODBC] paneline geçip, bağlantı kurulacak kullanıcı kimliğini tanımlıyoruz:
+  </li>
+</ul>
+
+<p><img src="images/100000000000015200000063E39E08E9.png" width="270" height="79" style="width:7.151cm;height:2.101cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015200000063E39E08E9.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>Nom d&#39;utilisateur [sysdba]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ODBC kaynağının sahibi</div></td></tr></table>
+
+<ul>
+  <li>[Tables] paneline geçiyoruz. Şifre isteniyor. Burada şifre [masterkey]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000219000000AE62FFF4E4.png" width="376" height="122" style="width:9.94cm;height:3.221cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000219000000AE62FFF4E4.png" /></p>
+<ul>
+  <li>[OK] komutunu giriyoruz. Ardından ODBC kaynağındaki tablo listesi görüntülenir:
+  </li>
+</ul>
+
+<p><img src="images/100000000000010D0000008F52BA0B8E.png" width="188" height="100" style="width:4.978cm;height:2.648cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010D0000008F52BA0B8E.png" /></p>
+<ul>
+  <li>[OpenOffice] belgesinde gösterilecek tabloları tanımlayabiliriz. Burada [ARTICLES] tablosunu seçip [OK] komutunu giriyoruz. Veri kaynağı tanımı tamamlanmıştır. Ardından, aktif belgenin veri kaynakları listesinde görünür:
+  </li>
+</ul>
+
+<p><img src="images/100000000000029D000000E23B22A499.png" width="468" height="158" style="width:12.39cm;height:4.187cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029D000000E23B22A499.png" /></p>
+<ul>
+  <li>Fareyi kullanarak yukarıdaki [ARTICLES] tablosunu [OpenOffice] metnine sürükleyebiliriz:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000320000000C705CCDBD0.png" width="560" height="139" style="width:14.81cm;height:3.678cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000320000000C705CCDBD0.png" /></p>
+<h2 id="311-odbc-firebird-kaynagnn-baglant-dizesi">3.11. <span style="color: #4f81bd">ODBC Firebird kaynağının bağlantı dizesi</span></h2>
+<ul>
+  <li>Visual Studio&#x27;yu başlatın ve [Affichage/Explorateur de serveurs] sunucu gezgini penceresini açın:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000B20000006D4A42F95B.png" width="142" height="87" style="display:inline-block; margin:4px;width:3.768cm;height:2.311cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B20000006D4A42F95B.png" /></td></tr></table>
+
+<ul>
+  <li>[Connexion de données] üzerine sağ tıklayın ve [Ajouter une connexion] seçeneğini seçin:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000168000001035D178B7C.png" width="252" height="181" style="width:6.668cm;height:4.8cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000168000001035D178B7C.png" /></p>
+<ul>
+  <li>[Provider] panelinde, ODBC kaynağını kullanmak istediğinizi belirtin (yukarıya bakın), ardından [Connection] paneline geçin:
+  </li>
+</ul>
+
+<p><img src="images/100000000000016E000001C9EB0998F9.png" width="256" height="320" style="width:6.779cm;height:8.46cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016E000001C9EB0998F9.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>Use data source name
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a>[demo-odbc-firebird]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">açılır menüden ODBC kaynağını seçin. Az önce oluşturulan kaynak görünmelidir. Gerekirse, [Refresh]&#x27;i kullanarak ODBC kaynak listesini yenileyin.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a>User name [SYSDBA]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">veritabanına bağlanmak için kullanılacak kimlik</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>Password [masterkey]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">bu kullanıcı adıyla ilişkili şifre</div></td></tr></table>
+
+<p>Burada da [Test Connection] düğmesi, bilgilerin geçerliliğini kontrol etmenizi sağlar:</p>
+<p><img src="images/100000000000010A000000CD8CF876FC.png" width="186" height="144" style="width:4.928cm;height:3.798cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010A000000CD8CF876FC.png" /></p>
+<ul>
+  <li>[OK] ile sihirbazı onaylayın. Ardından, veri kaynağı Visual Studio&#x27;daki [Explorateur de serveurs] penceresinde görünür:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000197000000DD59369B0A.png" width="285" height="155" style="width:7.541cm;height:4.089cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000197000000DD59369B0A.png" /></p>
+<ul>
+  <li>[ARTICLES] tablosuna çift tıklayarak tablodaki verilere erişilebilir:
+  </li>
+</ul>
+
+<p><img src="images/100000000000012500000058591CC2CE.png" width="205" height="62" style="width:5.419cm;height:1.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012500000058591CC2CE.png" /></p>
+<ul>
+  <li>[Firebird Server D:\temp\... ] bağlantısına sağ tıklayıp [Propriétés] seçeneğini seçtiğimizde, bağlantı özelliklerine erişebiliriz:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000285000000C60B9891CD.png" width="516" height="158" style="width:13.651cm;height:4.187cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000285000000C60B9891CD.png" /></p>
+<ul>
+  <li>[ConnectString] bağlantı dizesi, .NET kodunun veritabanına bağlantı kurmak için buna ihtiyaç duyması nedeniyle bilinmesi gereken ilginç bir özelliktir. Burada bu bağlantı dizesi şöyledir:
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>Provider=MSDASQL.1;Persist Security Info=False;User ID=SYSDBA;Data Source=demo-odbc-firebird;Extended Properties=&quot;DSN=demo-odbc-firebird;Driver=Firebird/InterBase(r) driver;Dbname=D:\temp\07-04-05\firebird\DBARTICLES.GDB;CHARSET=NONE;UID=SYSDBA&quot;
+</code></pre></div>
+<p>Bu bağlantı dizesinin birçok öğesinin varsayılan değerleri vardır. Aşağıdaki bağlantı dizesiyle yetinebiliriz:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>&quot;DSN=demo-odbc-firebird;UID=SYSDBA;PASSWORD=masterkey&quot;
+</code></pre></div>
+<p>Bu, ODBC sürücüsünün tanıtımını sonlandırır.</p>
+<p><span id="msde" name="msde" class="odt-bookmark-anchor"></span></p>
+<h2 id="312-sgbd-msdei-nereden-bulabilirim">3.12. <span style="color: #4f81bd"><strong>SGBD</strong> <strong>MSDE&#x27;i nereden bulabilirim?</strong></span></h2>
+<p>MSDE, Microsoft’un SGBD ve SQL Sunucusu’nun ücretsiz sürümüdür. Aşağıdaki adreste bulunabilir:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002C8000000C109EFB01D.png" width="498" height="135" style="display:inline-block; margin:4px;width:13.189cm;height:3.568cm;" class="odt-zoomable" data-zoom-src="images/10000000000002C8000000C109EFB01D.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000161000000C7700E9721.png" width="247" height="139" style="display:inline-block; margin:4px;width:6.541cm;height:3.678cm;" class="odt-zoomable" data-zoom-src="images/1000000000000161000000C7700E9721.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000025600000098A4B9FD09.png" width="340" height="86" style="display:inline-block; margin:4px;width:8.998cm;height:2.284cm;" class="odt-zoomable" data-zoom-src="images/100000000000025600000098A4B9FD09.png" /></td></tr></table>
+
+<p>Kurulum dosyasını indirin ve indirilen yürütülebilir dosyaya çift tıklayarak SGBD&#x27;i kurun. Bir pencere açılır ve kurulum klasörünü sorar. Başlık yanıltıcıdır. Bu, daha sonra silinebilecek geçici bir klasördür:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001B8000000B100EC0926.png" width="352" height="142" style="display:inline-block; margin:4px;width:9.31cm;height:3.748cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B8000000B100EC0926.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000A3000000BA96EC0075.png" width="130" height="149" style="display:inline-block; margin:4px;width:3.448cm;height:3.941cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A3000000BA96EC0075.png" /></td></tr></table>
+
+<p>[ReadmeMSDE2000A.htm] dosyasını dikkatlice okuyun. Yükleyici programı, yukarıda belirtilen [setup.exe]&#x27;tir. Parametreler verilebilmesi için komut satırından çalıştırılır. Başlıca parametreler şunlardır:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>Paramètre
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Açıklama</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">SAPWD=&quot;</span><span style="font-style:italic">MotDePasseRenforcé</span><span style="font-weight:bold">&quot;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Yönetici oturum açma adı &quot;<b>sa&quot;</b> için atanacak güçlü bir şifre belirler.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">INSTANCENAME=&quot;</span><span style="font-style:italic">NomInstance</span><span style="font-weight:bold">&quot;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Örnek adını tanımlar. <b>INSTANCENAME</b> belirtilmezse, kurulum programı varsayılan bir örnek yükler.</div></td></tr></table>
+
+<p>Yüklemeyi özelleştirmek için sıklıkla kullanılan diğer parametreler şunlardır:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>Paramètre
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Açıklama</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">DISABLENETWORKPROTOCOLS=</span><span style="font-style:italic">n</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Örneğin, diğer bilgisayarlarda çalışan uygulamalardan gelen ağ bağlantılarını kabul edip etmeyeceğini belirtir. Varsayılan olarak veya <b>DISABLENTWORKPROTOCOL=1 değerini</b> belirtirseniz, kurulum programı örneği ağ bağlantılarını reddedecek şekilde yapılandırır. Ağ bağlantılarını etkinleştirmek için <b>DISABLENETWORKPROTOCOLS=0 değerini</b> belirtin.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a>SECURITYMODE=SQL
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin, örneğin,</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">DATADIR=&quot;</span><span style="font-style:italic">chemin_dossier_données</span><span style="font-weight:bold">&quot;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Yükleyicinin sistem veritabanlarını, hata günlüklerini ve kurulum komut dosyalarını yükleyeceği klasörü belirtir. <i>chemin_dossier_données</i> için belirtilen değer, ters eğik çizgi (\) ile bitmelidir. Varsayılan bir örnek için, yükleyici belirtilen değere MSSQL\ ekler. Adlandırılmış bir örnek için, kurulum programı MSSQL$NomInstance\ ekler; burada <i>NomInstance</i>, <b>INSTANCENAME</b> parametresiyle belirtilen değerdir. Yükleyici, belirtilen konuma üç klasör oluşturur: bir Data klasörü, bir Log klasörü ve bir Script klasörü.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">TARGETDIR=&quot;</span><span style="font-style:italic">chemin_dossier_exécutables</span><span style="font-weight:bold">&quot;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Yükleyici programının MSDE 2000&#x27;in yürütülebilir dosyalarını yükleyeceği klasörü belirtir. <i>chemin_dossier_exécutables</i> için belirtilen değer, ters eğik çizgi (\) ile bitmelidir. Varsayılan bir örnek için, yükleyici belirtilen değere MSSQL\Binn ekler. Adlandırılmış bir örnek için, yükleyici MSSQL$NomInstance\Binn ekler; burada <i>NomInstance</i>, <b>INSTANCENAME</b> parametresiyle belirtilen değerdir.</div></td></tr></table>
+
+<p>Yukarıdaki kurulum önerilerini okuduktan sonra, kurulum dosyalarının çıkarıldığı klasöre gideriz ve aşağıdaki DOS komutunu veririz (ağsız SGBD kullanımı):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a>dos&gt;setup INSTANCENAME=&quot;MSDE140405&quot; SECURITYMODE=SQL SAPWD=&quot;azerty&quot;
+</code></pre></div>
+<ul>
+  <li>INSTANCENAME=&quot;MSDE140405&quot; - bu, MSDE adlı örneğimizin adı olacaktır. Birden fazla örnek kurabilirsiniz.
+  </li>
+  <li>SECURITYMODE=SQL - veritabanı sistemi karma kimlik doğrulama modunda çalışacaktır. Böylece MSDE&#x27;ye iki şekilde bağlanabileceğiz:
+    <ul>
+      <li>bir Windows yönetici hesabı ile
+      </li>
+      <li>MSDE hesabıyla - bu durumda bir kullanıcı adı ve şifre istenir. SGBD veritabanına bağlanan bir programda kullanılacak mod budur.
+      </li>
+    </ul>
+  </li>
+  <li>SAPWD=&quot;azerty&quot; - bu, SGBD kullanıcısının şifresidir. [sa] kullanıcısı, SGBD üzerinde yönetici haklarına sahiptir.
+  </li>
+</ul>
+
+<p>SGBD&#x27;i ağ üzerinden kullanmak için şu komut verilir:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>dos&gt;setup INSTANCENAME=&quot;MSDE140405&quot; SECURITYMODE=SQL SAPWD=&quot;azerty&quot; DISABLENETWORKPROTOCOLS=0
+</code></pre></div>
+<p>Yükleme programı oldukça basit ve hiçbir uyarı vermeden sona eriyor... Ancak SGBD&#x27;in [Menu Démarrer -&gt; Panneau de configuration -&gt; Ajouter et supprimer des programmes] seçeneği aracılığıyla yüklendiği görülebilir:</p>
+<p><img src="images/100000000000023800000020FB0EA27F.png" width="568" height="32" style="width:15.027cm;height:0.847cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000023800000020FB0EA27F.png" /></p>
+<p>Yükleme normalde C:\Program Files\Microsoft SQL Server\MSSQL$nomInstance dizinine yapılır:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000014100000089A7D7107E.png" width="257" height="110" style="display:inline-block; margin:4px;width:6.787cm;height:2.9cm;" class="odt-zoomable" data-zoom-src="images/100000000000014100000089A7D7107E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000155000000689A515F2E.png" width="273" height="83" style="display:inline-block; margin:4px;width:7.22cm;height:2.2cm;" class="odt-zoomable" data-zoom-src="images/1000000000000155000000689A515F2E.png" /></td></tr></table>
+
+<p>Kurulum klasöründeki [LOG] klasöründe, SGBD kurulum aşamasına ait günlük dosyası bulunur. Bu dosyada önemli bir bilgi yer alır: MSDE örneğinin adı:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a>2005-04-14 08:14:29.37 spid4     Le nom du serveur est «PORTABLE1_TAHE\MSDE140405».
+</code></pre></div>
+<p>Bu adı bilmek önemlidir, çünkü SGBD&#x27;in tüm istemcileri buna ihtiyaç duyacaktır. Bu günlük dosyaları yoksa, MSDE sunucusunun adının [machine_windows\nom_instance_MSDE] olduğunu öğrenebiliriz. Makinenin adı çeşitli yerlerde bulunabilir. Örneğin:</p>
+<ul>
+  <li>masaüstündeki [poste de travail]&#x27;e sağ tıklayın, [propriétés] seçeneğini seçin, ardından [Nom de l&#x27;ordinateur] panelini seçin:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000100000000EC8C3671B7.png" width="179" height="165" style="width:4.74cm;height:4.367cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000100000000EC8C3671B7.png" /></p>
+<p>MSDE sunucusunun nasıl başlatılacağı hâlâ bilinmemektedir. Normalde [Démarrer/Démarrage]&#x27;e bir kısayol yerleştirilmiştir. </p>
+<p><img src="images/10000000000002270000005DD3B3041E.png" width="386" height="65" style="width:10.201cm;height:1.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002270000005DD3B3041E.png" /></p>
+<p>Bu kısayolun özelliklerine bakıldığında, hedefin şu olduğu görülür:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>&quot;C:\Program Files\Microsoft SQL Server\80\Tools\Binn\sqlmangr.exe&quot; /n
+</code></pre></div>
+<p>[ C:\Program Files\Microsoft SQL Server] klasöründe şu alt klasörler bulunmaktadır:</p>
+<p><img src="images/10000000000000950000004F159055FB.png" width="149" height="79" style="width:3.941cm;height:2.088cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000950000004F159055FB.png" /></p>
+<ul>
+  <li>MSSQL$MSDE140405, az önce kurduğumuz MSDE örneğinin klasörüdür.
+  </li>
+  <li>MSSQL, önceki bir örnek olan MSDE&#x27;in klasörüdür. Adı olmadığı için buna varsayılan örnek denir.
+  </li>
+  <li>[80] klasörü, kurulu olan farklı MSDE örnekleri için ortak bir klasördür. MSDE örneğini başlatan kısayolun hedefi olan [sqlmangr.exe], [ 80\Tools\Binn] klasöründedir.
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[Démarrer -&gt; Programmes -&gt; Démarrage] kısayolunu kullanarak MSDE&#x27;i başlatalım. Durum çubuğuna bir simge eklenmesi dışında neredeyse hiçbir şey olmuyor:</div><img src="images/10000000000000630000002677E94433.png" width="99" height="38" style="display:inline-block; margin:4px;width:2.618cm;height:1.004cm;" class="odt-zoomable" data-zoom-src="images/10000000000000630000002677E94433.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Bu simgeye çift tıklayalım:</div><img src="images/100000000000011E000001036BBBC883.png" width="200" height="155" style="display:inline-block; margin:4px;width:5.299cm;height:4.11cm;" class="odt-zoomable" data-zoom-src="images/100000000000011E000001036BBBC883.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Burada önerilen MSDE sunucusu, bilgisayarda bulunan varsayılan</div><div style="margin:0 0 0.5em 0">[PORTABLE1_TAHE]&#x27;tir. Hatırlayalım ki</div><div style="margin:0 0 0.5em 0"> kurduğumuz MSDE sunucusunun adı</div><div style="margin:0 0 0.5em 0"> [PORTABLE1_TAHE\MSDE140405] olarak adlandırıldığını hatırlayalım.</div><div style="margin:0 0 0.5em 0"> uygun alana sunucunun adını değiştiriyoruz:</div><img src="images/100000000000011C0000010057486782.png" width="199" height="179" style="display:inline-block; margin:4px;width:5.258cm;height:4.74cm;" class="odt-zoomable" data-zoom-src="images/100000000000011C0000010057486782.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Her şey yolunda giderse, [MSDE140405] örneği başlatılmalıdır:</div><img src="images/10000000000001210000010268205001.png" width="202" height="181" style="display:inline-block; margin:4px;width:5.35cm;height:4.778cm;" class="odt-zoomable" data-zoom-src="images/10000000000001210000010268205001.png" /></td></tr></table>
+
+<p>İlk kontrolü yapabiliriz. [sqlmangr.exe]&#x27;in bulunduğu klasörün içinde, MSDE sunucusuna bağlanıp SQL komutlarını gönderebilmenizi sağlayan [osql.exe] konsol istemcisi bulunur. Kurulum sırasında, MSDE sunucumuzun [sa] yöneticisine [azerty] şifresini atadık. Konsol istemcisi aracılığıyla yeni kurulan sunucuya bağlanacağız. [osql -?] komutunu çalıştırdığımızda, olası parametrelerin listesi görüntülenir:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>C:\Program Files\Microsoft SQL Server\80\Tools\Binn&gt;osql -?
+<a id="__codelineno-50-2" name="__codelineno-50-2" href="#__codelineno-50-2"></a>utilisation : osql
+<a id="__codelineno-50-3" name="__codelineno-50-3" href="#__codelineno-50-3"></a>  [-U ID de connexion]
+<a id="__codelineno-50-4" name="__codelineno-50-4" href="#__codelineno-50-4"></a>  [-P mot de passe]
+<a id="__codelineno-50-5" name="__codelineno-50-5" href="#__codelineno-50-5"></a>  [-S serveur]
+<a id="__codelineno-50-6" name="__codelineno-50-6" href="#__codelineno-50-6"></a>  [-H nom de l&#39;hôte]
+<a id="__codelineno-50-7" name="__codelineno-50-7" href="#__codelineno-50-7"></a>  [-E connexion approuvée]
+<a id="__codelineno-50-8" name="__codelineno-50-8" href="#__codelineno-50-8"></a>  [-d utiliser le nom de la base de données]
+<a id="__codelineno-50-9" name="__codelineno-50-9" href="#__codelineno-50-9"></a>  [-l limite du temps de connexion]
+<a id="__codelineno-50-10" name="__codelineno-50-10" href="#__codelineno-50-10"></a>  [-t limite du temps de requête]
+<a id="__codelineno-50-11" name="__codelineno-50-11" href="#__codelineno-50-11"></a>  [-h en-têtes]
+<a id="__codelineno-50-12" name="__codelineno-50-12" href="#__codelineno-50-12"></a>  [-s séparateur de colonnes]
+<a id="__codelineno-50-13" name="__codelineno-50-13" href="#__codelineno-50-13"></a>  [-w largeur de colonne]
+<a id="__codelineno-50-14" name="__codelineno-50-14" href="#__codelineno-50-14"></a>  [-a taille du paquet]
+<a id="__codelineno-50-15" name="__codelineno-50-15" href="#__codelineno-50-15"></a>  [-e entrée d&#39;écho]
+<a id="__codelineno-50-16" name="__codelineno-50-16" href="#__codelineno-50-16"></a>  [-I Activer les identificateurs marqués]
+<a id="__codelineno-50-17" name="__codelineno-50-17" href="#__codelineno-50-17"></a>  [-L liste des serveurs]
+<a id="__codelineno-50-18" name="__codelineno-50-18" href="#__codelineno-50-18"></a>  [-c fin de cmd]           [-D nom ODBC DSN]
+<a id="__codelineno-50-19" name="__codelineno-50-19" href="#__codelineno-50-19"></a>  [-q &quot;requête cmdline&quot;]
+<a id="__codelineno-50-20" name="__codelineno-50-20" href="#__codelineno-50-20"></a>  [-Q &quot;requête cmdline&quot; et quitter]
+<a id="__codelineno-50-21" name="__codelineno-50-21" href="#__codelineno-50-21"></a>  [-n supprimer la numérotation]
+<a id="__codelineno-50-22" name="__codelineno-50-22" href="#__codelineno-50-22"></a>  [-m niveau d&#39;erreur]
+<a id="__codelineno-50-23" name="__codelineno-50-23" href="#__codelineno-50-23"></a>  [-r msgs vers stderr]
+<a id="__codelineno-50-24" name="__codelineno-50-24" href="#__codelineno-50-24"></a>  [-V severitylevel]
+<a id="__codelineno-50-25" name="__codelineno-50-25" href="#__codelineno-50-25"></a>  [-i fichier d&#39;entrée]
+<a id="__codelineno-50-26" name="__codelineno-50-26" href="#__codelineno-50-26"></a>  [-o fichier de sortie]
+<a id="__codelineno-50-27" name="__codelineno-50-27" href="#__codelineno-50-27"></a>  [-p imprimer les statistiques]  [-b abandon du lot d&#39;instruction après erreur]
+<a id="__codelineno-50-28" name="__codelineno-50-28" href="#__codelineno-50-28"></a>
+<a id="__codelineno-50-29" name="__codelineno-50-29" href="#__codelineno-50-29"></a>  [-X[1] désactive les commandes [et quitte avec un avertissement]]
+<a id="__codelineno-50-30" name="__codelineno-50-30" href="#__codelineno-50-30"></a>  [-O utiliser le comportement Old ISQL désactive les éléments suivants]
+<a id="__codelineno-50-31" name="__codelineno-50-31" href="#__codelineno-50-31"></a>      &lt;EOF&gt; traitement par lot d&#39;instructions
+<a id="__codelineno-50-32" name="__codelineno-50-32" href="#__codelineno-50-32"></a>      Mise à l&#39;échelle automatique de la largeur de la console
+<a id="__codelineno-50-33" name="__codelineno-50-33" href="#__codelineno-50-33"></a>      Messages larges
+<a id="__codelineno-50-34" name="__codelineno-50-34" href="#__codelineno-50-34"></a>      niveau d&#39;erreur par défaut de  -1 au lieu de 1
+<a id="__codelineno-50-35" name="__codelineno-50-35" href="#__codelineno-50-35"></a>  [-? description de la syntaxe]
+</code></pre></div>
+<p>Yukarıda belirtildiği gibi [MSDE140405] sunucusunu başlatalım, ardından bir DOS penceresinde [osql] komutunu kullanarak [portable1_tahe\msde140405] sunucusuna [sa, azerty] kimliğiyle bağlanalım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>C:\Program Files\Microsoft SQL Server\80\Tools\Binn&gt;OSQL.EXE -U sa -S portable1_tahe\msde140405 -P azerty
+<a id="__codelineno-51-2" name="__codelineno-51-2" href="#__codelineno-51-2"></a>1&gt;
+</code></pre></div>
+<p>[1&gt;] komut istemi, [osql]&#x27;in bir komut beklediğini gösterir. Bağlantı başarılı. [osql]&#x27;i doğru şekilde kullanmak için MSDE belgelerine bakmanız gerekir. Bu belgeler çeşitli formatlarda (pdf, htmlhelp, ...) mevcuttur. Bu belgeler oldukça kapsamlıdır. Genellikle bir MSDE veritabanıyla çalışmak için grafiksel bir istemci kullanılması tercih edilir. Bu, biraz ileride önerilmektedir. [osql]&#x27;ten çıkmak için [exit] komutu kullanılır:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a>1&gt; exit
+</code></pre></div>
+<p>Şimdi, yeni kurulan MSDE sunucusunda veritabanlarının nasıl oluşturulacağını göreceğiz. Öncesinde, bir MSDE sunucusunun kimlik doğrulama modunu değiştirmeye yarayan [MSDE Manager] aracını kısaca tanıtacağız. Aslında, bu tür bir sunucuyu varsayılan kurulum seçenekleriyle kurarsak, sunucunun kimlik doğrulama modu [authentification windows] türündedir. Bu kimlik doğrulama türü, yalnızca Windows makinesinde (muhtemelen bir etki alanı aracılığıyla) tanımlanmış kullanıcıların erişimine izin verir. Bir veritabanına bağlanarak içeriğini kullanmak isteyen bir VB.NET programı için bu mod pek pratik değildir. JDBC sürücüsü aracılığıyla SGBD&#x27;e erişen Java uygulamaları için durum daha da kötüdür. Bu durumda, önceki kimlik doğrulamasına ek olarak SGBD&#x27;te tanımlanmış kullanıcı adı ve şifre çiftlerini de kabul eden karma kimlik doğrulaması tercih edilir.  [MSDE Manager] aracı bu işlemi gerçekleştirmeye olanak tanır.</p>
+<h2 id="313-msde-manager-nerede-bulunur">3.13. <span style="color: #4f81bd">MSDE Manager nerede bulunur?</span></h2>
+<p>[MSDE Manager], SGBD ve MSDE için bir yönetim aracıdır. Bu araç, URL ve [http://www.valesoftware.com/] adreslerinde bulunabilir.</p>
+<p>Yukarıdaki bağlantıyı takip ederek ücretsiz sürümü indirebiliriz:</p>
+<p><img src="images/10000000000001DF000000A58DD9EB0F.png" width="335" height="116" style="width:8.871cm;height:3.057cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DF000000A58DD9EB0F.png" /></p>
+<p><img src="images/10000000000002830000006F9DD0057E.png" width="452" height="79" style="width:11.957cm;height:2.088cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002830000006F9DD0057E.png" /></p>
+<p>Deneme sürümünün kullanım süresi kısadır. Bu durum bizim için uygundur, çünkü programı yalnızca tek ve çok belirli bir işlem için kullanacağız. Ürünü indirip kuruyoruz. Masaüstüne bir kısayol eklenir. Bu kısayolu kullanarak MSDE Manager&#x27;ı başlatıyoruz. İlk pencereleri geçtikten sonra şu pencereye ulaşıyoruz:</p>
+<p><img src="images/10000000000000CC000000734605C99E.png" width="163" height="92" style="width:4.32cm;height:2.431cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000CC000000734605C99E.png" /></p>
+<ul>
+  <li>MSDE140405 sunucusunu başlatın
+  </li>
+  <li>Windows makinesinde yönetici olarak oturum açmış olmanız gerekir
+  </li>
+  <li>[SQL Server Group] bağlantısına sağ tıklayın ve [New SQL Server Registration] seçeneğini seçin:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000BA000001289A7A947B.png" width="130" height="207" style="width:3.44cm;height:5.479cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000BA000001289A7A947B.png" /></p>
+<p><img src="images/1000000000000118000000659AB4849C.png" width="196" height="71" style="width:5.181cm;height:1.87cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000118000000659AB4849C.png" /></p>
+<p>Aşağıdaki özellikler sayfası açılır:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000179000001C23D304EEB.png" width="264" height="315" style="display:inline-block; margin:4px;width:6.98cm;height:8.331cm;" class="odt-zoomable" data-zoom-src="images/1000000000000179000001C23D304EEB.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-53-1" name="__codelineno-53-1" href="#__codelineno-53-1"></a>Server Name 
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"> <b>portable1_tahe\msde140405 </b>- bağlanmak istediğiniz MSDE örneğinin adı</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-54-1" name="__codelineno-54-1" href="#__codelineno-54-1"></a>Connection 
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Windows kimlik doğrulaması </b>- bu mod her zaman kullanılabilir ve bir Windows makinesi yöneticisinin sunucuya bağlanmasına olanak tanır MSDE</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-55-1" name="__codelineno-55-1" href="#__codelineno-55-1"></a>Server Group 
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"> Görüntülenen tek sunucu grubunu seçin: [SQL Server Group]</div></td></tr></table>
+
+<p>[OK] seçeneğine tıklandığında, MSDE140405 sunucusunun özellik ağacı görüntülenir:</p>
+<p><img src="images/10000000000001170000008AA5D14AF0.png" width="195" height="97" style="width:5.158cm;height:2.558cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001170000008AA5D14AF0.png" /></p>
+<p>Veritabanı oluşturmaya başlayabiliriz. Ancak bunu yapmayacağız çünkü daha önce incelediğimiz IBExpert ürününün bir klonu olan başka bir ürün kullanacağız. Sadece MSDE&#x27;in kimlik doğrulama modunu değiştireceğiz. Yukarıdaki MSDE140405 sunucusuna sağ tıklayıp [Design] seçeneğini seçelim:</p>
+<p><img src="images/1000000000000124000000CDEAD66674.png" width="204" height="144" style="width:5.41cm;height:3.798cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000124000000CDEAD66674.png" /></p>
+<p>Aşağıdaki bilgi penceresi açılır:</p>
+<p><img src="images/100000000000019900000177994A8959.png" width="286" height="262" style="width:7.571cm;height:6.937cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019900000177994A8959.png" /></p>
+<p>[General] paneli, bağlı olduğumuz MSDE sunucusu hakkında bilgi verir. Bizi ilgilendiren sayfa [Security]&#x27;tir:</p>
+<p><img src="images/100000000000011F000000B4FC932507.png" width="201" height="126" style="width:5.308cm;height:3.328cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011F000000B4FC932507.png" /></p>
+<p>Burada, MSDE sunucusunun kimlik doğrulama modunun [SQL Server and Windows] olduğundan emin olunmalıdır. Böylece, MSDE sunucusuna iki şekilde bağlanılabilir:</p>
+<ul>
+  <li>bir Windows yönetici hesabıyla – burada yapılan da budur
+  </li>
+  <li>bir MSDE hesabı ile – bu durumda bir kullanıcı adı ve şifre istenir. SGBD veritabanına bağlanan bir programda kullanılacak yöntem budur.
+  </li>
+</ul>
+
+<p>Bu seçimi onaylayıp MSDE Manager&#x27;dan çıkıyoruz. Artık buna ihtiyacımız olmayacak. MSDE veritabanlarını oluşturmak için başka bir araç kullanacağız: EMS MS SQL Manager.</p>
+<p><span id="mssqlmanager" name="mssqlmanager" class="odt-bookmark-anchor"></span></p>
+<h2 id="314-ems-ms-ve-sql-manager-nereden-bulabiliriz">3.14. <span style="color: #4f81bd"><strong>EMS</strong> <strong>, MS ve SQL Manager&#x27;ı nereden bulabiliriz?</strong></span></h2>
+<p>EMS, MS ve SQL Manager, SGBD Microsoft SQL Server ve dolayısıyla MSDE ile çalışmaya olanak tanıyan bir grafik araçtır. Daha önce açıklanan IB-Expert aracına çok benzemektedir. URL [http://sqlmanager.net/] (Nisan 2005) sürümünde mevcuttur:</p>
+<p><img src="images/1000000000000243000001C00FDC0A0E.png" width="405" height="314" style="width:10.717cm;height:8.301cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000243000001C00FDC0A0E.png" /></p>
+<p>Site, birçok SGBD için yönetim araçları sunmaktadır. [MS SQL Manager] bağlantısını takip edin:</p>
+<p><img src="images/100000000000024A00000109AFBE30FE.png" width="410" height="186" style="width:10.85cm;height:4.911cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024A00000109AFBE30FE.png" /></p>
+<p>Yukarıda, ürünün hafifletilmiş sürümünü seçiyoruz. Bunu indirip kurun. Aşağıdakine benzer bir klasör elde edersiniz:</p>
+<p><img src="images/1000000000000099000000A360E69812.png" width="107" height="114" style="width:2.828cm;height:3.02cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000099000000A360E69812.png" /></p>
+<p>Yürütülebilir dosya [MsManager.exe]&#x27;tir. Normalde [Démarrer] menüsünde bir kısayol bulunur:</p>
+<p><img src="images/10000000000000C70000004DAB473BF3.png" width="199" height="77" style="width:5.263cm;height:2.036cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C70000004DAB473BF3.png" /></p>
+<p>MS SQL Manager başlatıldığında aşağıdaki pencere görüntülenir:</p>
+<p><img src="images/10000000000001B200000093E7F28B18.png" width="304" height="103" style="width:8.04cm;height:2.718cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B200000093E7F28B18.png" /></p>
+<p>Öncelikle, üzerinde çalışmak istediğimiz MSDE sunucusunu [Database/Register Host] seçeneği ile kaydedelim:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000613000001EAAFA0E555.png" width="680" height="214" style="display:inline-block; margin:4px;width:17.997cm;height:5.669cm;" class="odt-zoomable" data-zoom-src="images/1000000000000613000001EAAFA0E555.png" /></td></tr></table>
+
+<p><strong>Açıklamalar</strong>:</p>
+<ul>
+  <li><b>1. adım </b>- Daha önce de belirtildiği gibi, MSDE iki kimlik doğrulama modunu destekler: Windows ve SQL Sunucusu. [windows] modunda, Windows makinesindeki hesaplar kullanılır. [SQL Server] modunda ise SGBD hesapları kullanılır. [SQL Server], [Windows] modunda veya [Windows, SQL Server] karma modunda çalışabilir. [Windows] kimlik doğrulama modu her zaman mevcuttur. Karma kimlik doğrulama modu ise her zaman etkin değildir. MSDE Manager ile bunu nasıl etkinleştireceğimizi gördük. Yukarıda, bağlantı bir yönetici hesabıyla gerçekleştirilmiştir.
+  </li>
+  <li><b>2</b>.<b> adım </b>- Kimlik doğrulama başarılı olduktan sonra, MSDE&#x27;in varsayılan veritabanları önerilir. Yukarıda, bunların tümü seçilmiştir.
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004CF000002EE7F83EA87.png" width="616" height="375" style="display:inline-block; margin:4px;width:16.286cm;height:9.922cm;" class="odt-zoomable" data-zoom-src="images/10000000000004CF000002EE7F83EA87.png" /></td></tr></table>
+
+<p><strong>Açıklamalar</strong>:</p>
+<ul>
+  <li><b>3. adım</b>: Seçilen veritabanlarının yönetim seçenekleri belirlenebilir. Burada, varsayılan olarak sunulan seçenekler korunmuştur.
+  </li>
+  <li><b>4. adım</b>: MSDE sunucusunu [Register] düğmesiyle kaydediyoruz
+  </li>
+</ul>
+
+<p>MSDE sunucusu, veritabanı gezgininde görünür:</p>
+<p><img src="images/10000000000000F80000006E05D35EDC.png" width="198" height="88" style="width:5.248cm;height:2.328cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000F80000006E05D35EDC.png" /></p>
+<p>[Database/Create Database] seçeneğini kullanarak bir veritabanı oluşturalım:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000065E00000318EE5E28A4.png" width="680" height="330" style="display:inline-block; margin:4px;width:17.997cm;height:8.744cm;" class="odt-zoomable" data-zoom-src="images/100000000000065E00000318EE5E28A4.png" /></td></tr></table>
+
+<p><strong>2. adım:</strong></p>
+<p>Bu bilgi sayfası görüntülendiğinde, [dbarticles] veritabanı oluşturulmuş demektir. Bunu [Test Connect] düğmesiyle doğrulayabiliriz. [Database alias] alanına istediğimiz herhangi bir şey yazabiliriz. Burada şunu belirttik:</p>
+<ul>
+  <li>veritabanının adı
+  </li>
+  <li>veritabanının bulunduğu MSDE sunucusunun adı
+  </li>
+  <li>bu veritabanının sahibi olacak [admarticles] kullanıcısı ve şifresi [mdparticles]. Bu kullanıcı henüz oluşturulmadı, ancak yakında oluşturulacak.
+  </li>
+</ul>
+
+<p><strong>3. adım:</strong></p>
+<ul>
+  <li>[Register] düğmesiyle yeni veritabanını [MS SQL Server ]&#x27;e kaydediyoruz. Kaydedildikten sonra, [admarticles] veritabanı veritabanları listesinde görünür. Üzerine çift tıkladığınızda özelliklerinin ağaç yapısı görüntülenir.
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001340000007FFDA0B774.png" width="246" height="102" style="display:inline-block; margin:4px;width:6.518cm;height:2.688cm;" class="odt-zoomable" data-zoom-src="images/10000000000001340000007FFDA0B774.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000012A0000012E1B525A1E.png" width="238" height="242" style="display:inline-block; margin:4px;width:6.308cm;height:6.391cm;" class="odt-zoomable" data-zoom-src="images/100000000000012A0000012E1B525A1E.png" /></td></tr></table>
+
+<p>[admarticles] veritabanının yöneticisi olacak yeni bir oturum açma hesabı oluşturalım.</p>
+<ul>
+  <li>[Tools/Login manager] seçeneğini seçin:
+  </li>
+</ul>
+
+<p><img src="images/100000000000010D00000056DBE8E5DB.png" width="215" height="69" style="width:5.689cm;height:1.819cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010D00000056DBE8E5DB.png" /></p>
+<ul>
+  <li>Zaten iki kullanıcı hesabının tanımlandığını görüyoruz:
+    <ul>
+      <li>[BUILTIN\Administrateurs]: Bu kullanıcı adı, Windows kimlik doğrulamasını kullanır. MSDE sunucusunun bulunduğu Windows makinesinin yöneticilerini temsil eder
+      </li>
+      <li><b>sa</b>: Bu oturum açma bilgisi SQL kimlik doğrulamasını kullanır. Varsayılan olarak MSDE sunucusunun yöneticisidir. Hatırlatmak gerekirse, SGBD MSDE kurulumundaki ayarlara göre, şifresi [azerty]&#x27;tir.
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<ul>
+  <li>Giriş alanına sağ tıklayıp yeni bir giriş ekleyelim:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000081000000659013FEBF.png" width="103" height="81" style="display:inline-block; margin:4px;width:2.731cm;height:2.14cm;" class="odt-zoomable" data-zoom-src="images/1000000000000081000000659013FEBF.png" /></td></tr></table>
+
+<ul>
+  <li>Yeni giriş bilgisinin özelliklerini tanımlayacağımız bir giriş penceresi açılır:
+  </li>
+</ul>
+
+<p><img src="images/100000000000015A000000E2BC1C789F.png" width="277" height="181" style="width:7.318cm;height:4.778cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015A000000E2BC1C789F.png" /></p>
+<ul>
+  <li><b>Giriş Adı</b>: admarticles
+  </li>
+  <li><b>Şifre</b>: mdparticles
+  </li>
+</ul>
+
+<ul>
+  <li>[OK] düğmesine tıklandığında, MS Manager bize yürüteceği SQL sorgularını gösterir:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001E40000003EE2415138.png" width="387" height="50" style="width:10.238cm;height:1.311cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E40000003EE2415138.png" /></p>
+<p>Yukarıda gösterilen SQL dili Transact-SQL&#x27;dir; SQL ise MSDE&#x27;in dilidir. Bu kodun [OK] tarafından yürütülmesini talep ediyoruz</p>
+<ul>
+  <li>yeni oturum açma bilgisi oturum açma listesine eklenir:
+  </li>
+</ul>
+
+<p><img src="images/100000000000011E0000006724CBEBE0.png" width="229" height="82" style="width:6.048cm;height:2.178cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011E0000006724CBEBE0.png" /></p>
+<ul>
+  <li>[dbarticles] veritabanının özellikler penceresinde, [users] üzerine sağ tıklayarak [dbarticles] veritabanında haklara sahip bir kullanıcı oluşturuyoruz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001560000009F1C867502.png" width="274" height="127" style="width:7.241cm;height:3.371cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001560000009F1C867502.png" /></p>
+<ul>
+  <li>Böylece aşağıdaki pencere açılır:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001650000005AFC39A022.png" width="285" height="72" style="width:7.548cm;height:1.909cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001650000005AFC39A022.png" /></p>
+<ul>
+  <li>[Login] açılır menüsünde mevcut kullanıcı adlarının listesi bulunur. [admarticles] kullanıcı adını seçin.
+  </li>
+  <li>[Name]&#x27;te bir kullanıcı adı girilir. Aynı giriş bilgisine birden fazla kullanıcı atanabilir. Bu nedenle MSDE&#x27;te bir kullanıcı oluşturmak için önce bir giriş bilgisi oluşturulması gerekir. [User] paneli şu şekilde görünür:
+  </li>
+</ul>
+
+<p><img src="images/100000000000015A00000059F980FD15.png" width="277" height="71" style="width:7.318cm;height:1.879cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015A00000059F980FD15.png" /></p>
+<ul>
+  <li>Şimdi, kullanıcımızın yetkilerini tanımlamamızı sağlayacak [Member Of] paneline geçelim:
+  </li>
+</ul>
+
+<p><img src="images/100000000000016F000000C50A71CFA3.png" width="302" height="159" style="width:7.98cm;height:4.209cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016F000000C50A71CFA3.png" /></p>
+<ul>
+  <li>MSDE&#x27;i sık kullanmıyorum ve sol pencerede önerilen rollerin her birinin tam anlamını bilmiyorum. [db_owner] rolü cazip görünüyor (owner=sahip). Dolayısıyla, [admarticles] kullanıcımız için bunu seçiyoruz:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000243000000CF78626571.png" width="463" height="166" style="width:12.248cm;height:4.38cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000243000000CF78626571.png" /></p>
+<ul>
+  <li> Seçimlerimizi yukarıdaki [Compile] düğmesiyle onaylıyoruz. Yürütme sırasında sunulan SQL sorguları şunlardır:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001BB00000071DAF2A914.png" width="354" height="90" style="width:9.379cm;height:2.388cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BB00000071DAF2A914.png" /></p>
+<ul>
+  <li>Bunları [OK] ile derliyoruz. Artık [dbarticles] veritabanında bir kullanıcıya sahibiz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000B2000000D4C3B0CA8C.png" width="142" height="170" style="width:3.768cm;height:4.491cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000B2000000D4C3B0CA8C.png" /></p>
+<ul>
+  <li>Şimdi bir tablo oluşturalım. [Tables] üzerine sağ tıklayıp [New Table] seçeneğini seçiyoruz. Tablo özelliklerini tanımlama penceresi açılır:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000FB000000B35FEECC85.png" width="201" height="143" style="width:5.308cm;height:3.791cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FB000000B35FEECC85.png" /></p>
+<ul>
+  <li>Öncelikle, [Table Name] giriş alanını kullanarak tabloya [ARTICLES] adını verelim. Ardından [Fields] paneline geçelim:
+  </li>
+</ul>
+
+<p><img src="images/10000000000002800000005D43DEA536.png" width="512" height="74" style="width:13.54cm;height:1.969cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002800000005D43DEA536.png" /></p>
+<ul>
+  <li>Aşağıdaki alanları tanımlayalım:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001D6000000C8B0EB8B41.png" width="376" height="160" style="width:9.948cm;height:4.23cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D6000000C8B0EB8B41.png" /></p>
+<p>Tanımımızı &quot;derlemedikçe&quot; tablo oluşturulmaz. Yukarıdaki [Compile] düğmesini kullanarak tablo tanımını tamamlayalım. [MS SQL Manager], tablo oluşturma sorgularını (SQL) hazırlar ve onay ister:</p>
+<p><img src="images/100000000000011B000000B473BBB9C3.png" width="226" height="144" style="width:5.988cm;height:3.808cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011B000000B473BBB9C3.png" /></p>
+<p>İlginç bir şekilde, [MS SQL Manager], çalıştırdığı SQL sorgularını görüntüler. Bu, Transact-SQL dilini öğrenmeye de olanak tanır. [Commit] düğmesi, devam eden işlemi onaylamaya, [Rollback] düğmesi ise iptal etmeye yarar. Burada [Commit] ile işlemi onaylıyoruz. Bu işlem tamamlandıktan sonra, [MS SQL Manager] oluşturulan tabloyu veritabanımızın dizin yapısına ekler:</p>
+<p><img src="images/10000000000000F000000051617DF85F.png" width="192" height="65" style="width:5.078cm;height:1.707cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000F000000051617DF85F.png" /></p>
+<p>Tabloya çift tıklayarak özelliklerine erişilebilir:</p>
+<p><img src="images/10000000000001E100000072F8761D66.png" width="385" height="91" style="width:10.178cm;height:2.408cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E100000072F8761D66.png" /></p>
+<p>[Checks] paneli, tabloya yeni bütünlük kısıtlamaları eklememizi sağlar. [ARTICLES] tablosu için aşağıdaki kısıtlamaları oluşturacağız:</p>
+<ul>
+  <li>[ID, PRIX, STOCKACTUEL, STOKMINIMUM] alanlarının değeri &gt;=0 olmalıdır
+  </li>
+  <li>[NOM] alanı boş olmamalıdır
+  </li>
+</ul>
+
+<p>[Checks] panelinde, boş alana sağ tıklayarak yeni bir kısıtlama olan [New check]&#x27;i ekleyelim:</p>
+<p><img src="images/100000000000010C000000A03751D327.png" width="214" height="128" style="width:5.667cm;height:3.388cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010C000000A03751D327.png" /></p>
+<ul>
+  <li>Kısıtlamalar düzenleme sayfası şu şekilde görünür:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001EF0000009FF56A75B9.png" width="396" height="127" style="width:10.478cm;height:3.371cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EF0000009FF56A75B9.png" /></p>
+<p><strong>Name</strong>: kısıtlamanın adı</p>
+<p><strong>Tablo</strong>: kısıtlamanın uygulandığı tablo</p>
+<p><strong>Tanım</strong>: kısıtlamanın ifadesi</p>
+<p>Kısıtlama, yukarıdaki [Compile] düğmesi ile derlenir.</p>
+<ul>
+  <li>Yine [MS SQL Manager], yürütülen SQL komutlarını gösterir:
+  </li>
+</ul>
+
+<p><img src="images/100000000000018B00000054AA47A42C.png" width="316" height="67" style="width:8.361cm;height:1.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018B00000054AA47A42C.png" /></p>
+<ul>
+  <li>Bunlar, [Commit] düğmesi (gösterilmemiştir) ile onaylanır. [ARTICLES] tablosundaki [Checks] paneline geri dönülürse, yeni kısıtlama görünür:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000E40000006238B5E10A.png" width="183" height="78" style="width:4.83cm;height:2.071cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E40000006238B5E10A.png" /></p>
+<ul>
+  <li>Diğer kısıtlamaları da aynı şekilde tanımlayarak sonunda şu listeyi elde ederiz:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000132000000A96EA53B96.png" width="214" height="118" style="width:5.667cm;height:3.127cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000132000000A96EA53B96.png" /></p>
+<p>Bunu yaptıktan sonra, [ARTICLES] tablosundaki [DDL] panelini açalım: </p>
+<p><img src="images/100000000000020D0000006A366B0E67.png" width="420" height="85" style="width:11.111cm;height:2.238cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000020D0000006A366B0E67.png" /></p>
+<p>Bu panel, tüm kısıtlamalarıyla birlikte tablonun oluşturulmasına yönelik Transact-SQL kodunu verir. Bu kodu daha sonra tekrar çalıştırmak üzere bir komut dosyasına kaydedebiliriz:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES</span><span class="p">]</span><span class="w"> </span><span class="p">(</span>
+<a id="__codelineno-56-2" name="__codelineno-56-2" href="#__codelineno-56-2"></a><span class="w">  </span><span class="p">[</span><span class="n">id</span><span class="p">]</span><span class="w"> </span><span class="nb">int</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a><span class="w">  </span><span class="p">[</span><span class="n">nom</span><span class="p">]</span><span class="w"> </span><span class="nb">varchar</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="w"> </span><span class="k">COLLATE</span><span class="w"> </span><span class="n">French_CI_AS</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-4" name="__codelineno-56-4" href="#__codelineno-56-4"></a><span class="w">  </span><span class="p">[</span><span class="n">prix</span><span class="p">]</span><span class="w"> </span><span class="nb">float</span><span class="p">(</span><span class="mi">53</span><span class="p">)</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-5" name="__codelineno-56-5" href="#__codelineno-56-5"></a><span class="w">  </span><span class="p">[</span><span class="n">stockactuel</span><span class="p">]</span><span class="w"> </span><span class="nb">int</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-6" name="__codelineno-56-6" href="#__codelineno-56-6"></a><span class="w">  </span><span class="p">[</span><span class="n">stockminimum</span><span class="p">]</span><span class="w"> </span><span class="nb">int</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-7" name="__codelineno-56-7" href="#__codelineno-56-7"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_uq</span><span class="p">]</span><span class="w"> </span><span class="k">UNIQUE</span><span class="w"> </span><span class="p">([</span><span class="n">nom</span><span class="p">]),</span>
+<a id="__codelineno-56-8" name="__codelineno-56-8" href="#__codelineno-56-8"></a><span class="w">  </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="w"> </span><span class="p">([</span><span class="n">id</span><span class="p">]),</span>
+<a id="__codelineno-56-9" name="__codelineno-56-9" href="#__codelineno-56-9"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_id</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">id</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span>
+<a id="__codelineno-56-10" name="__codelineno-56-10" href="#__codelineno-56-10"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_nom</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">nom</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;&gt;</span><span class="w"> </span><span class="s1">&#39;&#39;</span><span class="p">),</span>
+<a id="__codelineno-56-11" name="__codelineno-56-11" href="#__codelineno-56-11"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_prix</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">prix</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span>
+<a id="__codelineno-56-12" name="__codelineno-56-12" href="#__codelineno-56-12"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_stockactuel</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">stockactuel</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span>
+<a id="__codelineno-56-13" name="__codelineno-56-13" href="#__codelineno-56-13"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_stockminimum</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">stockminimum</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<a id="__codelineno-56-14" name="__codelineno-56-14" href="#__codelineno-56-14"></a><span class="p">)</span>
+<a id="__codelineno-56-15" name="__codelineno-56-15" href="#__codelineno-56-15"></a><span class="k">ON</span><span class="w"> </span><span class="p">[</span><span class="k">PRIMARY</span><span class="p">]</span>
+<a id="__codelineno-56-16" name="__codelineno-56-16" href="#__codelineno-56-16"></a><span class="k">GO</span>
+</code></pre></div>
+<p>Şimdi [ARTICLES] tablosuna bazı veriler girmemizin zamanı geldi. Bunun için [Data] panelini kullanalım:</p>
+<p><img src="images/1000000000000173000000661BC0810F.png" width="297" height="82" style="width:7.848cm;height:2.161cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000173000000661BC0810F.png" /></p>
+<p>[+] düğmesi bir satır eklemeye, [-] düğmesi ise bir satırı silmeye yarar. Veriler, tablonun her satırındaki giriş alanlarına doğrudan yazılarak girilir. Bir satır, aşağıdaki [Post Edit] düğmesi ile onaylanır:</p>
+<p><img src="images/100000000000014E000000217C59589A.png" width="234" height="23" style="width:6.181cm;height:0.609cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014E000000217C59589A.png" /></p>
+<p>İki ürün oluşturalım:</p>
+<p><img src="images/100000000000013B00000091C434733C.png" width="252" height="116" style="width:6.668cm;height:3.067cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013B00000091C434733C.png" /></p>
+<p>[MS SQL Manager], SQL sorgularını [Tools/Show SQL Editor] veya [F12] seçeneği ile oluşturmaya olanak tanır. Böylece, sorguları çalıştırabileceğimiz gelişmiş bir SQL sorgu düzenleyicisine erişebiliriz. Sorgular kaydedilir ve böylece daha önce çalıştırılmış bir sorguya geri dönebiliriz. İşte bir örnek:</p>
+<p><img src="images/100000000000015500000059AACE0FB4.png" width="273" height="71" style="width:7.22cm;height:1.879cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015500000059AACE0FB4.png" /></p>
+<p>Yukarıdaki [Execute] düğmesiyle SQL sorgusunu çalıştırıyoruz. Aşağıdaki sonucu elde ediyoruz:</p>
+<p><img src="images/100000000000012B0000007C4160AB28.png" width="239" height="99" style="width:6.331cm;height:2.618cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012B0000007C4160AB28.png" /></p>
+<p>Örneklerimizi burada sonlandıracağız. [MS SQL Manager - MSDE] çifti, tıpkı [IBExpert - Firebird] çifti gibi, veritabanı öğrenimi için de mükemmel bir örnek teşkil etmektedir. </p>
+<h2 id="315-odbc-msde-kaynag-olusturma">3.15. <span style="color: #4f81bd">ODBC [MSDE] kaynağı oluşturma</span></h2>
+<p>SQL Sunucusu için ODBC sürücüsü, normalde Windows makinelerde varsayılan olarak yüklenmiştir.</p>
+<ul>
+  <li>[Démarrer -&gt; Paramètres -&gt; Outil de configuration -&gt; Outils d&#x27;administration -&gt; Sources de données ODBC] aracını başlatın:
+  </li>
+</ul>
+
+<p><img src="images/10000000000002300000004F5D5AC060.png" width="392" height="55" style="width:10.368cm;height:1.461cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002300000004F5D5AC060.png" /></p>
+<ul>
+  <li>Aşağıdaki pencere açılır:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001C9000000A624EE6794.png" width="320" height="116" style="width:8.46cm;height:3.067cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C9000000A624EE6794.png" /></p>
+<ul>
+  <li>[Add] adında yeni bir sistem veri kaynağı ekleyelim ([System DSN] paneli); bunu, önceki paragrafta oluşturduğumuz MSDE veritabanıyla ilişkilendireceğiz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A2000001554A2FC10C.png" width="334" height="273" style="width:8.848cm;height:7.22cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A2000001554A2FC10C.png" /></p>
+<ul>
+  <li>öncelikle kullanılacak ODBC sürücüsünü belirtmemiz gerekiyor. Yukarıda, [SQL Server] için sürücüyü seçiyoruz, ardından [Terminer]&#x27;i oluşturuyoruz. Ardından, [SQL Server]&#x27;in ODBC sürücüsü sihirbazı devreye giriyor:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000169000001413C3D98D1.png" width="289" height="257" style="width:7.638cm;height:6.787cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000169000001413C3D98D1.png" /></p>
+<ul>
+  <li>Çeşitli alanları dolduruyoruz:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>Nom [odbc-msde-articles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">kaynak adı ODBC - herhangi bir isim olabilir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a>Description
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">herhangi bir isim olabilir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a>Serveur SQLMap
+<a id="__codelineno-59-2" name="__codelineno-59-2" href="#__codelineno-59-2"></a>portable_tahe\msde140405
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">MSDE kaynak verilerini barındıran sunucunun adı ODBC</div></td></tr></table>
+
+<ul>
+  <li>yeni bilgiler eklemek için [Suivant] olarak değiştirilir:
+  </li>
+</ul>
+
+<p><img src="images/100000000000016C0000013EF1B8A5C5.png" width="291" height="254" style="width:7.698cm;height:6.727cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016C0000013EF1B8A5C5.png" /></p>
+<ul>
+  <li>Çeşitli alanları dolduruyoruz:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a>Authentification SQL Server
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ODBC veri kaynağına, MSDE sunucusunda kayıtlı bir kullanıcı adıyla bağlanacağımızı belirtiriz</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-61-1" name="__codelineno-61-1" href="#__codelineno-61-1"></a>ID de connexion [admarticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">kullanıcı adı</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a>Mot de passe [mdparticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">kullanıcı şifresi</div></td></tr></table>
+
+<ul>
+  <li>Bir önceki paragrafta oluşturulan kullanıcıyı (admarticles, mdparticles) ilk kez kullandığımızı fark edeceksiniz. Yine [Suivant] komutunu vererek aşağıdaki yeni sayfayı elde ediyoruz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001280000013F4CF43D16.png" width="237" height="255" style="width:6.258cm;height:6.749cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001280000013F4CF43D16.png" /></p>
+<ul>
+  <li>Çeşitli alanları dolduruyoruz:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a>Changer la base ...
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[dbarticles] veritabanını, [admarticles] kullanıcısı için varsayılan veritabanı olarak seçiyoruz</div></td></tr></table>
+
+<ul>
+  <li>[Suivant] komutunu vererek aşağıdaki yeni sayfayı elde ediyoruz:
+  </li>
+</ul>
+
+<p><img src="images/100000000000016D000001415D1A7652.png" width="292" height="257" style="width:7.721cm;height:6.787cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016D000001415D1A7652.png" /></p>
+<ul>
+  <li>Varsayılan değerleri kabul edip [Terminer] komutunu çalıştırıyoruz. Oluşturulacak ODBC kaynağının özelliklerinin bir özeti aşağıda verilmiştir:
+  </li>
+</ul>
+
+<p><img src="images/100000000000019D00000157488DAC85.png" width="289" height="240" style="width:7.648cm;height:6.348cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019D00000157488DAC85.png" /></p>
+<ul>
+  <li>[Tester la source de données] düğmesi, bilgilerimizin geçerliliğini kontrol etme fırsatı sunar. MSDE&#x27;in başlatıldığını kontrol edin ve ardından bağlantıyı test edin:
+  </li>
+</ul>
+
+<p><img src="images/100000000000012D000000A4B339D3F7.png" width="241" height="131" style="width:6.368cm;height:3.47cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012D000000A4B339D3F7.png" /></p>
+<ul>
+  <li>Artık [admarticles, mdparticles] çiftinin tanındığından eminiz.
+  </li>
+</ul>
+
+<p>Ek testler için okuyucu,<a href="#testersourceodbc"><u><span style="color: #0563c1"> 3.10</span></u></a>. paragrafında açıklanan prosedürü takip edebilir.</p>
+<h2 id="316-msde-veritabanna-baglant-dizesi">3.16. <span style="color: #4f81bd">MSDE veritabanına bağlantı dizesi</span></h2>
+<ul>
+  <li>Visual Studio&#x27;yu başlatın ve [Affichage/Explorateur de serveurs] sunucu gezgini ekranını görüntüleyin:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000B20000006D4A42F95B.png" width="142" height="87" style="display:inline-block; margin:4px;width:3.768cm;height:2.311cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B20000006D4A42F95B.png" /></td></tr></table>
+
+<ul>
+  <li>[Connexion de données] üzerine sağ tıklayın ve [Ajouter une connexion] seçeneğini seçin:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000162000001090766D8DA.png" width="247" height="186" style="width:6.548cm;height:4.911cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000162000001090766D8DA.png" /></p>
+<ul>
+  <li>[Provider] panelinde, SQL Sunucusu kaynağını kullanmak istediğinizi belirtin, ardından [Connection] paneline geçin. Burada ODBC sürücüsünü kullanmadığınızı unutmayın.
+  </li>
+</ul>
+
+<p><img src="images/10000000000001B20000018E7DFA7404.png" width="347" height="334" style="width:9.178cm;height:8.848cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B20000018E7DFA7404.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a>Nom de serveur
+<a id="__codelineno-64-2" name="__codelineno-64-2" href="#__codelineno-64-2"></a>[portable1_tahe\msde140405]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">bağlanılan MSDE sunucusunun adı</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-65-1" name="__codelineno-65-1" href="#__codelineno-65-1"></a>Nom d&#39;utilisateur [admarticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">veritabanına bağlanmak için kullanılacak kimlik bilgisi</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-66-1" name="__codelineno-66-1" href="#__codelineno-66-1"></a>Mot de passe [mdparticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">bu kullanıcı adıyla ilişkili şifre</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a>base de données [dbarticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Çalışmak istediğiniz veritabanı</div></td></tr></table>
+
+<p>[Tester la connexion] düğmesi, bilgilerin geçerliliğini kontrol etmenizi sağlar:</p>
+<p><img src="images/100000000000011B000000ACDD9BAD26.png" width="198" height="121" style="width:5.241cm;height:3.191cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011B000000ACDD9BAD26.png" /></p>
+<ul>
+  <li>[OK] ile sihirbazı onaylayın. Oldukça ilginç bir şekilde, yeni bir pencere bağlantı özelliklerini sorar:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001B10000009F74A3D3F9.png" width="346" height="111" style="width:9.16cm;height:2.939cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B10000009F74A3D3F9.png" /></p>
+<ul>
+  <li>Bu bilgileri tekrar girip [OK] komutunu çalıştırıyoruz. Ardından, veri kaynağı Visual Studio&#x27;daki [Explorateur de serveurs] penceresinde görünür:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000141000000F85245F936.png" width="257" height="198" style="width:6.787cm;height:5.248cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000141000000F85245F936.png" /></p>
+<ul>
+  <li>[ARTICLES] tablosuna çift tıklayarak tablodaki verilere erişebiliriz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000FD0000005737580C0B.png" width="203" height="70" style="width:5.359cm;height:1.84cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FD0000005737580C0B.png" /></p>
+<ul>
+  <li>[Explorateur de serveurs] panelindeki [portable1_tahe\msde140405.dbarticles.admarticles] bağlantısına sağ tıklayıp [Propriétés] seçeneğini seçtiğimizde, bağlantı özelliklerine erişebiliriz:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001EB000000DBC783EBF2.png" width="393" height="175" style="width:10.388cm;height:4.641cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EB000000DBC783EBF2.png" /></p>
+<ul>
+  <li>[ConnectString] bağlantı dizesi, .NET kodunun veritabanına bağlantı kurmak için buna ihtiyaç duyması nedeniyle bilinmesi gereken ilginç bir özelliktir. Burada bu bağlantı dizesi şöyledir:
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-68-1" name="__codelineno-68-1" href="#__codelineno-68-1"></a>Provider=SQLOLEDB.1;Persist Security Info=False;User ID=admarticles;Initial Catalog=dbarticles;Data Source=portable1_tahe\msde140405;Use Procedure for Prepare=1;Auto Translate=True;Packet Size=4096;Workstation ID=PORTABLE1_TAHE;Use Encryption for Data=False;Tag with column collation when possible=False
+</code></pre></div>
+<p>Bu bağlantı dizesinin birçok öğesinin varsayılan değerleri vardır. Aşağıdaki bağlantı dizesiyle yetinebiliriz:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-69-1" name="__codelineno-69-1" href="#__codelineno-69-1"></a>&quot;Provider=SQLOLEDB.1;Persist Security Info=False;User ID=admarticles;Initial Catalog=dbarticles;Data Source=portable1_tahe\msde140405;PASSWORD=mdparticles&quot;
+</code></pre></div>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        <strong>Serge Tahé</strong> tarafından yazılan bu kurs-eğitim kılavuzu, aşağıdaki koşullar altında kamuoyuna sunulmaktadır:
+        <em>Creative Commons Atıf – Ticari Olmayan Kullanım –
+        Aynı Şekilde Paylaş 3.0 Değiştirilemez</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
